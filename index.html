@@ -2,1030 +2,1584 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Larissas Pflegeplan – Skincare, Haare & Körper</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#7c3d52">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAM+UlEQVR42tWae3BU93XHzzm/e/fefeqBhF4ggZ5IIJAQeiCMeNjG4Njx2CSZtNR1Ou2kIW4z08xk2vG4/aP5pzPtpGmnr/HUmSRN4jQBx2Ni2QbH2BgbCZCMESBLixBCj5UEQkir3b3P369/XD1WSAFJK1F8NbOjvVrd/dzf73e+v3O+5+LLO59DAECceQVEhKmfWX9zTky9n3nB6ZMw60OzT866IN79WZhz/VkXnO9SiAi0gvSw4vQAIH1xx945SV9oekCgLzQ9AkoPFf3MF4kF0QMCPVT0wuaCC8EFEi2EHgHpIaEnIjOqrS5Zv/+lw4gIXMz+z/npAYAekrHntq34PA2HD+VuK6/6+lN6JEqM3ZceEemhiFoiI6rtPHwoNS/HNq3KrxzIr9+qhyMk0b3pEZyN7P+VnjGmhyMbHt1evKeO25wYA4Cdhw95UpK4ac0bytP0M0H8gOiRkHDW2CPaluVLS6n/s6+DEEiIhIJzb1pK3Z8cNGM6MboH/WQQPxh6IiY4tzQjXiKJkRnVap9/1pMSEE7gAiCR4Lxo7/bc6s3GRBTj72E2PUC8jK4YPRESY/pEhIhKHtuxdtsm2zCJCBkZEW1t5caSx+oF58gIZg4EgJoXnpNUF3Dx++gRp2V0xeiZxLhl6+ORdTVbvvbDvzUVFjX1pIw027KcS237w6cd1Y8/nIWUui6naHedEYk6gTGXfkpGV4YeERkjbTyiBvyPfvdPv/z976bkZl9673TpnvpV69dy07I0PWdLSXZ5iRBi7j0AIAhR9tQel9cjbD4vPSLSytADEoEQWjhSvLv2q//88sb9DYKLgY4u27KK66tWl+SDEILzwkeqAUBwAXPxCQVA8tqsrI1FlqYTEcwnYrQS9MQkWzcAYM93vnHgpW97U5O1iSgSdnzSkpqdIctyZmkBk2WX15NVXuywwrwHFyAgo6xwagbmSfuklaDXJyIpOZn7vvfNzNICU9MBkUkMADqbW4tqKwEgNTc7kJkeuXVbkmW494HAXLJTH82lRwRa3nVPTNLGw2sryp77x7/JLC0wYpqzuCWXfGfo5khvaGNDHQih+L3phXnRkTv9Fz//fUtoemb6Wi4xSZoR3zj6KRldNnqmjYcLd1Y//fd/5U1JNmK6ox6CcyQKNn2q+jzpeWtMzQCA1UXrkLGrHzRPSuacQ3AuAMb7h251dEuqAkLMpUeMq8gSXjlMGwuX7Nn+5Mt/QUSWYdCMriMAdJ5pKX2khiQmuA0ASdmrVb83dCl47eMWZMQtSwgRT+98zcUj71i6MS2jd9EDTFVky7DuwxMFO6r2fe+bwubc5tOyKIRgEouNT1z79FJhTYWz0YIAX1qqrCiSS/7kv14bvBwkSZrkckaaCIku/PKt7o/OKz6P4Hw2/Yyo0jLQEzOi0cwNBU/89bcAkdvcmVchhPPFTJaCTa3ugK+otpJbNgBw2/akBhSfBwFs3Tj+/X+/8KvG8NCIEAIQbcMc7ug++Q+vXPxVo+xxz6QYdxkQgIAgJb5b2abpW5V64KUXZdVlGaYz9oJzWVUAYGLkzujg0IXjp1KzMoa6epIz0xWvR9icuVyKzxsbHZNVVXDe+vNj7b896c9MV7zu6O2xiaER27IUv2++sZ9dEyecpSG37F2HDwUy04yYRowJIYhIUpWb1/s6m1uBC7ff13ul44lvPR+62n35w6a0tdmF1Vs8yQHF6wYBAAIR1YDXtuzb3X0gBDEmuWRJcd2XHhGkBPOc2NhE5bP7CnZUOZrjDLwR1Vob39fCE+u3blpTVtx+qlnxuLd9eR8AGNFY7+XOpqONuZtLXR63EAIRhRCCC0JkqoKIThgshB4ApURyTEs3U9Zk1hx6xjYtIuScu1RlpC90/tiJ/MpNRc/sAwEA0PT620746pGo7HIVVG/JLd8QPHtBm4iw2VkaCOHc0hzNmZ9+qiJbWnVCZOn6tq99yZ3kty1bCOFSlYGOa82vv13zzBNFdVvNmM5te+L2nYGOrq0H9jrFlxDCSWzKGmoVz6S8zJul3Z8eAXDKWlxCbWVpRnp+btGuWtu0EEFWlVCwu+13p3e/8FVPkt+M6QBAEmv/6Kzi9awpK7Kn4tvJ87hl24YxmQUtgR7irMXFurCOTNuGWf7UXpdHtU2LydLNnv62907v+uODbr/PjOmIACAA4Nybxyv370Yk27LikgQUtm1EY4SEgEuhx/lldEFVOSLaphXISCvYUcVtGwkR6fbA4LanH1c8HkvXZbfqcI7cGBjpC1U//TgSujxu2zAF54DIJCk2FtbHIySxqTtaFP0MtLQUT4GRFYnl7t3kSUkyYzoysi2ruHYrCI6Eslsd6R0Y7OrRwpHPPz6XmpPZcaZF8XrSc3My8nOZqtiGCYjR23cmS61FRu1dy11aiiMiABmtq6mYSnMmJU8AXmtpu9HWziQ5oyA3q3Dde//92r4//6Pi+qqhrus9be1XPmrOKMgrqq5QXHJ48JatG5LXI+bJ0hZKj1Myuhh6RG7ZvtTk9MI8zrlT+MmqMtzde+n9j90BX/ljO1etyQKAYFOrALFpz3bZreZXbc6v2hwZHbt69sIHP/l16a66kas9znKamYHF0yPEb2QLc6OIyNT0lLVZvrQUUzMkmZEkXT75yUhfqGL/7tScTBBgRGMuj/vM0cbyPfWyWzWjGjICITwB35YndhXXbe1p+zzU1ikpSoL0cJe1uDAfE7jNk9dkIqIkS5ZpffSz1wGw4fmDqdkZZky3dF1WlNH+ob72YO2zBxy/BBGRiNvcjMbcSf6s3DXh0LDkkqey7SXSOzOwOCfQuWIgMx0AYuPh0798s3RnTW75BkszAIEYcctGRs1vvJNVuD4tL8fS9HjHwbERgiebLE2XAi7gHBKgn9sfuH/vxNn1/OmrYuHIx/97rHzvjtzyDWZMc7YkbnNJkc2YdvHEqe1f+RK3OY8vF4UgWdLGJvrOXpRVFYRIkP6u/sCCOj/O/upO8gvBtz65N3tDganpSCSEkBSX7FY4Fy2N7yNjhdVbiJHLowohxGR+Jkhi3afOhkM3JUUGAQnSA8TL6ML6VgBAjCGiJ+B3e72WpiOApLhAiN62z0NXr1um2XS0sXRH9fljJ5BobVlx9oYCADBjOpOYPhENnvhEUhXgidBP2RQ4LaOL6rohIiMQYOkGSYy55P72q8HmT90BX/7W8vGbI5zz/S++IDgfvt53/eKVq+c/K2uoTcvNAYD2o++O9Q+qAX/c6l8KPcQF8eLoCdHm3NYNAMFkCQjPv3k8Fo5s2deQkp0BAI3/+qOKxxskxWVqek5pYU5p4a2e/ssnz6zKzc5Zl9vx25OK15sgffxbWuzYAyJwYcQ0QNSisQ9+/OtA2qqdh55NzkizLav/SnCg81rdwSe5bSOipRumpqfl5TQ8/5w3OXDmP37BLY5sJp9MkB7jrcUF9WsBEJBzbhumEdNO/c/RkvptxfVVlqZbhskk6eRPjxTVVfpWpdiG6VTMRGTGNCQav3xttLtP9igQV6QnSA/T1uLCu82IQESjN0KhgdCWxxuySvLNmAaATJaHr93oOvfZi6/+k+NkTSqnzWW32tH4YdtvTqgBr7CXk37SWlxUrxwAmCTd7OrZuKsuqyTfjGpEJKsuktiHP3u9cv/utHVrTE3HKXrJrXSfOtfyk98ofo8Qy7ZyZvqDi+30OwmoHdNX5WSZMU32qMwlD1693vrW+13nP0vJzhju7nV53EyWuW079E3/+ZqkKhhXRi0XPSJIS3hOgbnk8ODN8dBwIHv1rZ7+K6eaU7JWn3vzeFFNRWFNRbCpNdjUWtZQm5KT2fnu6fM/OiopMiE5Bdry0gNMV2QLf8pCAEpMD0fGB4YHe/tCHd2bH3uESdJb//LqwZf+Mi0vJ6to/XB370Cwu+fDc1fe+J3sVtB5+GEF6BHiZXQxz4gQUfBUs23ZO//gmZTsjGM/eKWwpiItL0cPRwAgNTP9zqcdbUfedXlVmN52VoAe51qLC3pGBAQSTYRule6oFjbvuxLsamn7zk9/6Bj//a2Xz716ZGJoxJ3sF7ZY9qiNp4e7rMUFPuECAiRFvtMbGmrvyigtePvffrztqUeTs1bHRscvv3Gi893TRKQGvE5faEXpZ1mLC6SfquuZOR65HewZvT06dP3GN37wd10nm9uOvDMxeEvxeRHhwdADIL5y8NuLpkdEREvTM8sKtSS33+uVo8a10y0uVWGKU6PAA6J3KrJF0wMACFlVRrpupG/IH21vj4yOuQM+ELCMWdpC6AFRWgr99FuiobZO5pJVv1dwsSz5/cLpnd+kpdMjAoDsVkGIB08//UKJ0DvWfmJ17RLHHqdd2kToE3REElk58UH8haWPn4EE6OGeDvg9PAWAxMZ+ZgYSo8f5eydztWH2pxMf+8maePnp4f70sFTNiR975+//BzoNY1ffdhSxAAAAAElFTkSuQmCC">
+<meta name="apple-mobile-web-app-title" content="Pflegeplan">
+<title>Mein Pflegeplan</title>
 <style>
   :root{
-    --bg:#faf3ef;
-    --card:#ffffff;
-    --ink:#3a2f2b;
-    --muted:#8a7a73;
-    --accent:#a9556f;
-    --accent-dark:#7c3d52;
-    --sage:#7c9885;
-    --line:#ecdfd8;
-    --stop:#c0392b;
-    --stop-bg:#fbeae8;
-    --warn:#b5730f;
-    --warn-bg:#fdf1de;
-    --info:#2f6f8f;
-    --info-bg:#e7f2f6;
-    --ok:#3f7d5c;
-    --ok-bg:#e9f5ee;
+    --bg:#faf3ef; --card:#fff; --ink:#3a2f2b; --muted:#8a7a73;
+    --accent:#a9556f; --accent-dark:#7c3d52; --line:#ecdfd8;
+    --stop:#c0392b; --stop-bg:#fbeae8;
+    --warn:#a86a10; --warn-bg:#fdf1de;
+    --info:#2f6f8f; --info-bg:#e7f2f6;
+    --ok:#3f7d5c; --ok-bg:#e9f5ee;
   }
-  *{box-sizing:border-box;}
-  body{
-    margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    background:var(--bg); color:var(--ink); line-height:1.5;
-  }
-  header{
-    background:linear-gradient(135deg,var(--accent-dark),var(--accent));
-    color:#fff; padding:18px 20px 0 20px; position:sticky; top:0; z-index:20;
-    box-shadow:0 2px 10px rgba(0,0,0,.08);
-  }
-  header h1{margin:0 0 4px 0; font-size:20px; font-weight:700;}
-  header p.sub{margin:0 0 14px 0; font-size:13px; opacity:.9;}
-  nav{display:flex; gap:4px; overflow-x:auto; padding-bottom:0;}
-  nav button{
-    background:rgba(255,255,255,.12); border:none; color:#fff; padding:10px 14px;
-    font-size:13.5px; cursor:pointer; border-radius:10px 10px 0 0; white-space:nowrap;
-    opacity:.8; font-weight:600;
-  }
-  nav button.active{background:var(--bg); color:var(--accent-dark); opacity:1;}
-  main{max-width:900px; margin:0 auto; padding:18px 14px 60px 14px;}
-  section.tab{display:none;}
-  section.tab.active{display:block;}
-  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:16px; box-shadow:0 1px 3px rgba(0,0,0,.03);}
-  h2{font-size:17px; color:var(--accent-dark); margin:0 0 10px 0;}
-  h3{font-size:14.5px; color:var(--accent-dark); margin:18px 0 8px 0;}
-  h4{font-size:13.5px; margin:12px 0 6px 0; color:var(--ink);}
-  p{font-size:14px;}
-  small.note{color:var(--muted); font-size:12.5px;}
-  .banner{background:#fff8e8; border:1px solid #ecd9a6; color:#6b5a1e; padding:10px 14px; border-radius:10px; font-size:13px; margin-bottom:16px;}
-  label.row{display:flex; align-items:flex-start; gap:8px; padding:6px 0; font-size:14px; cursor:pointer;}
-  label.row input[type=checkbox]{margin-top:3px; width:16px; height:16px; flex-shrink:0;}
-  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
-  @media (max-width:640px){.grid2{grid-template-columns:1fr;}}
-  .zonewrap{display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 10px 26px;}
-  .zonewrap label{font-size:12px; background:var(--bg); border:1px solid var(--line); border-radius:20px; padding:4px 10px; cursor:pointer;}
-  .zonewrap input{margin-right:4px;}
-  button.primary{
-    background:var(--accent); color:#fff; border:none; padding:10px 18px; border-radius:9px;
-    font-size:14px; font-weight:600; cursor:pointer; margin-top:6px;
-  }
-  button.primary:hover{background:var(--accent-dark);}
-  button.secondary{
-    background:var(--bg); color:var(--accent-dark); border:1px solid var(--accent); padding:8px 14px;
-    border-radius:9px; font-size:13.5px; cursor:pointer; font-weight:600;
-  }
-  button.tiny{background:none; border:1px solid var(--line); border-radius:7px; padding:3px 9px; font-size:12px; cursor:pointer; color:var(--muted);}
-  input[type=date], input[type=text], select, textarea{
-    font-size:14px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); width:100%;
-  }
-  textarea{min-height:60px; font-family:inherit;}
-  .msg{border-radius:10px; padding:10px 14px; margin:8px 0; font-size:13.5px;}
-  .msg.stop{background:var(--stop-bg); color:var(--stop); border:1px solid #f0c7c1;}
-  .msg.warn{background:var(--warn-bg); color:var(--warn); border:1px solid #f3ddb0;}
-  .msg.info{background:var(--info-bg); color:var(--info); border:1px solid #c7dfe9;}
-  .msg.ok{background:var(--ok-bg); color:var(--ok); border:1px solid #c7e6d5;}
-  table{width:100%; border-collapse:collapse; font-size:13px;}
-  th,td{border:1px solid var(--line); padding:7px 8px; text-align:left; vertical-align:top;}
-  th{background:var(--bg); color:var(--accent-dark);}
-  .badge{display:inline-block; font-size:11px; padding:2px 8px; border-radius:12px; font-weight:600;}
-  .badge.behalten{background:var(--ok-bg); color:var(--ok);}
-  .badge.ersetzen{background:var(--warn-bg); color:var(--warn);}
-  .badge.achtung{background:var(--stop-bg); color:var(--stop);}
-  .badge.neu{background:var(--info-bg); color:var(--info);}
-  .histrow{font-size:12.5px; border-bottom:1px dashed var(--line); padding:6px 0; color:var(--muted);}
-  .histrow b{color:var(--ink);}
-  .prodlist{margin-top:8px;}
-  .prodline{display:flex; justify-content:space-between; align-items:center; padding:6px 0; border-bottom:1px solid var(--line); font-size:13.5px;}
-  .tag{display:inline-block; font-size:10.5px; background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:1px 6px; margin-left:4px; color:var(--muted);}
-  .flexrow{display:flex; gap:8px; flex-wrap:wrap; align-items:center;}
-  footer{max-width:900px; margin:0 auto; padding:0 14px 40px 14px; color:var(--muted); font-size:12px; text-align:center;}
-  .tabbtn-wrap{overflow-x:auto; -webkit-overflow-scrolling:touch;}
-  nav::-webkit-scrollbar{height:0;}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.5;}
+  header{background:linear-gradient(135deg,var(--accent-dark),var(--accent));color:#fff;
+         padding:calc(12px + env(safe-area-inset-top)) 14px 0 14px;position:sticky;top:0;z-index:30;
+         box-shadow:0 2px 10px rgba(0,0,0,.10);}
+  header h1{margin:0 0 9px 0;font-size:18px;font-weight:700;}
+  nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;}
+  nav::-webkit-scrollbar{display:none;}
+  nav button{background:rgba(255,255,255,.14);border:none;color:#fff;padding:10px 13px;font-size:13.5px;
+             cursor:pointer;border-radius:10px 10px 0 0;white-space:nowrap;opacity:.85;font-weight:600;}
+  nav button.active{background:var(--bg);color:var(--accent-dark);opacity:1;}
+  nav button .dot{display:inline-block;min-width:17px;height:17px;line-height:17px;border-radius:9px;
+                  background:var(--stop);color:#fff;font-size:11px;margin-left:5px;padding:0 4px;}
+  main{max-width:940px;margin:0 auto;padding:14px 11px calc(60px + env(safe-area-inset-bottom)) 11px;}
+  section.tab{display:none;} section.tab.active{display:block;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px;margin-bottom:13px;
+        box-shadow:0 1px 3px rgba(0,0,0,.03);}
+  h2{font-size:17px;color:var(--accent-dark);margin:0 0 9px 0;}
+  h3{font-size:14.5px;color:var(--accent-dark);margin:15px 0 7px 0;}
+  p{font-size:14px;} small.note{color:var(--muted);font-size:12.5px;display:block;}
+  .msg{border-radius:10px;padding:9px 12px;margin:6px 0;font-size:13.5px;}
+  .msg.stop{background:var(--stop-bg);color:var(--stop);border:1px solid #f0c7c1;}
+  .msg.warn{background:var(--warn-bg);color:var(--warn);border:1px solid #f3ddb0;}
+  .msg.info{background:var(--info-bg);color:var(--info);border:1px solid #c7dfe9;}
+  .msg.ok{background:var(--ok-bg);color:var(--ok);border:1px solid #c7e6d5;}
+  button.primary{background:var(--accent);color:#fff;border:none;padding:13px 18px;border-radius:10px;
+                 font-size:15px;font-weight:600;cursor:pointer;width:100%;margin-top:8px;}
+  button.primary:active{background:var(--accent-dark);}
+  button.secondary{background:var(--bg);color:var(--accent-dark);border:1px solid var(--accent);
+                   padding:10px 14px;border-radius:10px;font-size:14px;cursor:pointer;font-weight:600;}
+  button.tiny{background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:12.5px;
+              cursor:pointer;color:var(--muted);}
+  input[type=date],input[type=text],input[type=number],input[type=password],select,textarea{
+    font-size:16px;padding:10px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);
+    width:100%;font-family:inherit;}
+  textarea{min-height:70px;}
+  label.fld{display:block;font-size:12.5px;color:var(--muted);margin:10px 0 3px 0;font-weight:700;
+            text-transform:uppercase;letter-spacing:.4px;}
 
-  /* ---- Mobile-Optimierung ---- */
-  @media (max-width:700px){
-    header{padding:14px 12px 0 12px;}
-    header h1{font-size:17px;}
-    main{padding:14px 10px 50px 10px;}
-    .card{padding:14px 13px; border-radius:12px;}
-    nav button{padding:9px 11px; font-size:13px;}
-    label.row{padding:9px 0; font-size:14.5px;}
-    label.row input[type=checkbox]{width:20px; height:20px;}
-    .zonewrap{margin-left:12px;}
-    .zonewrap label{padding:7px 12px; font-size:13px;}
-    button.primary{width:100%; padding:14px; font-size:15px;}
-    button.secondary{width:100%; padding:12px;}
-    /* Wochenplan als Karten statt Tabelle */
-    #weekTable, #weekTable tr, #weekTable td, #weekTable th{display:block; width:100%;}
-    #weekTable tr:first-child{display:none;}
-    #weekTable tr{border:1px solid var(--line); border-radius:10px; margin-bottom:12px; overflow:hidden;}
-    #weekTable td{border:none; border-bottom:1px solid var(--line);}
-    #weekTable td:last-child{border-bottom:none;}
-    #weekTable td:nth-child(2)::before{content:"☀️ Morgens"; display:block; font-weight:700; font-size:12px; color:var(--accent-dark); margin-bottom:4px;}
-    #weekTable td:nth-child(3)::before{content:"🌙 Abends"; display:block; font-weight:700; font-size:12px; color:var(--accent-dark); margin-bottom:4px;}
-    #weekTable td:nth-child(4)::before{content:"🧴 Körper"; display:block; font-weight:700; font-size:12px; color:var(--accent-dark); margin-bottom:4px;}
-    #weekTable td:nth-child(5)::before{content:"💇 Haare"; display:block; font-weight:700; font-size:12px; color:var(--accent-dark); margin-bottom:4px;}
-    #weekTable textarea{min-height:96px;}
-    #assessTable, #newRecTable, #ruleTable{font-size:12.5px;}
-    .prodline{flex-direction:column; align-items:flex-start; gap:6px;}
-    .flexrow input[type=date]{max-width:100%;}
-  }
+  /* Wochenleiste */
+  .weekbar{display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;}
+  .weekbar::-webkit-scrollbar{display:none;}
+  .wday{flex:1 0 13%;min-width:44px;border:1px solid var(--line);border-radius:11px;background:#fff;
+        padding:7px 3px;text-align:center;cursor:pointer;}
+  .wday.sel{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .wday.today{border-color:var(--accent);border-width:2px;}
+  .wday .dw{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;opacity:.75;}
+  .wday .dn{font-size:16px;font-weight:700;line-height:1.25;}
+  .wday .marks{font-size:9px;letter-spacing:1px;min-height:12px;}
+  .chip{display:inline-block;width:8px;height:8px;border-radius:4px;margin:0 1px;}
+
+  details.acc{border:1px solid var(--line);border-radius:11px;margin-bottom:7px;overflow:hidden;background:#fff;}
+  details.acc>summary{padding:11px 13px;font-size:14px;font-weight:600;cursor:pointer;list-style:none;
+                      display:flex;align-items:center;background:#fdfaf8;}
+  details.acc>summary::-webkit-details-marker{display:none;}
+  details.acc>summary::after{content:"▾";color:var(--muted);font-size:13px;margin-left:6px;}
+  details.acc[open]>summary::after{content:"▴";}
+  details.acc>summary .cnt{font-size:11.5px;background:var(--accent);color:#fff;border-radius:10px;
+                           padding:1px 7px;margin-left:auto;}
+  .accbody{padding:4px 13px 10px 13px;}
+
+  .pitem{display:flex;align-items:flex-start;gap:9px;padding:9px 0;border-bottom:1px solid #f6efeb;font-size:14px;}
+  .pitem:last-child{border-bottom:none;}
+  .pitem input[type=checkbox]{margin-top:2px;width:21px;height:21px;flex-shrink:0;accent-color:var(--accent);}
+  .pitem.blocked{opacity:.5;}
+  .pitem.blocked .pname{text-decoration:line-through;text-decoration-color:var(--muted);}
+  .pitem .why{font-size:11.5px;color:var(--stop);margin-top:2px;}
+  .pitem.conflict{background:var(--stop-bg);border-radius:8px;padding-left:6px;padding-right:6px;}
+
+  .zonewrap{display:flex;flex-wrap:wrap;gap:5px;margin:3px 0 6px 30px;}
+  .zonewrap label{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:20px;
+                  padding:5px 10px;cursor:pointer;}
+  .zonewrap input{margin-right:4px;accent-color:var(--accent);}
+  .tag{display:inline-block;font-size:10.5px;background:var(--bg);border:1px solid var(--line);border-radius:8px;
+       padding:1px 6px;margin-left:3px;color:var(--muted);white-space:nowrap;}
+  .flexrow{display:flex;gap:7px;flex-wrap:wrap;align-items:center;}
+  .slotbox{border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:11px;background:#fdfaf8;}
+  .slotbox>.sh{font-size:13px;font-weight:700;color:var(--accent-dark);margin-bottom:6px;}
+  .quota{font-size:11.5px;color:var(--muted);margin-top:6px;}
+  .quota b{color:var(--ink);}
+  .bar{height:9px;background:#f0e6e1;border-radius:6px;overflow:hidden;margin-top:5px;}
+  .bar>i{display:block;height:100%;border-radius:6px;}
+  .prodcard{border:1px solid var(--line);border-radius:11px;padding:12px;margin-bottom:9px;background:#fff;}
+  .prodcard .nm{font-size:14.5px;font-weight:600;}
+  .prodcard .meta{font-size:12px;color:var(--muted);margin-top:2px;}
+  .grouphead{font-size:12.5px;font-weight:700;color:var(--accent-dark);text-transform:uppercase;
+             letter-spacing:.5px;margin:15px 0 7px 0;border-bottom:2px solid var(--line);padding-bottom:4px;}
+  .shoprow{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;}
+  .shoprow input[type=checkbox]{width:21px;height:21px;accent-color:var(--accent);flex-shrink:0;}
+  table{width:100%;border-collapse:collapse;font-size:13px;}
+  th,td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top;}
+  th{background:var(--bg);color:var(--accent-dark);}
+  .badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:12px;font-weight:600;}
+  .badge.gut{background:var(--ok-bg);color:var(--ok);}
+  .badge.mittel{background:var(--warn-bg);color:var(--warn);}
+  .badge.schlecht{background:var(--stop-bg);color:var(--stop);}
+  .badge.neu{background:var(--info-bg);color:var(--info);}
+  .score{font-size:34px;font-weight:800;line-height:1;}
+  footer{max-width:940px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:11.5px;text-align:center;}
 </style>
 </head>
 <body>
 
 <header>
-  <h1>🌿 Pflegeplan – Larissa</h1>
-  <p class="sub">Skincare · Haare · Körper · IPL & Rasur-sicher geplant</p>
-  <div class="tabbtn-wrap">
+  <h1>🌿 Mein Pflegeplan</h1>
   <nav id="tabnav">
-    <button data-tab="heute" class="active">Heute</button>
-    <button data-tab="woche">Wochenplan</button>
+    <button data-tab="plan" class="active">Plan</button>
     <button data-tab="produkte">Produkte</button>
-    <button data-tab="empfehlungen">Empfehlungen</button>
-    <button data-tab="wissen">Pflegewissen</button>
-    <button data-tab="daten">Daten &amp; Speichern</button>
+    <button data-tab="einkauf">Einkauf <span class="dot" id="shopDot" style="display:none">0</span></button>
+    <button data-tab="check">Produkt-Check</button>
+    <button data-tab="wissen">Wissen</button>
+    <button data-tab="daten">Daten</button>
   </nav>
-  </div>
 </header>
 
 <main>
 
-<div class="banner" id="topbanner">
-  📱 <b>Aufs Handy:</b> Datei antippen und im Browser öffnen (Safari/Chrome), dann über „Teilen → Zum Home-Bildschirm“ als App-Icon ablegen. Deine Einträge werden automatisch im Browser gespeichert. Zusätzlich kannst du unter „Daten &amp; Speichern“ jederzeit eine Sicherungsdatei erstellen.
-  <span id="storageWarn" style="display:none;"><br>⚠️ Automatisches Speichern ist in dieser Ansicht nicht möglich – bitte unter „Daten &amp; Speichern“ manuell sichern.</span>
-</div>
-
-<!-- ===================== TAB: HEUTE ===================== -->
-<section class="tab active" id="tab-heute">
+<!-- ================= PLAN ================= -->
+<section class="tab active" id="tab-plan">
 
   <div class="card">
-    <h2>Tages-Log</h2>
-    <label>Datum
-      <input type="date" id="logDate">
-    </label>
-
-    <h3>Gesicht – morgens (AM)</h3>
-    <div id="face-am-list"></div>
-
-    <h3>Gesicht – abends (PM)</h3>
-    <div id="face-pm-list"></div>
-
-    <h3>Körper</h3>
-    <small class="note">Bei Produkten mit Wirkstoff (Säuren, Retinoid, Azelainsäure, Benzoylperoxid, Zink) bitte die behandelte(n) Zone(n) angeben – nur so kann die IPL-/Rasur-Prüfung funktionieren.</small>
-    <div id="body-list"></div>
-
-    <h3>Haare</h3>
-    <div id="hair-list"></div>
-
-    <h3>IPL &amp; Rasur heute</h3>
-    <label class="row"><input type="checkbox" id="iplToday"> Heute IPL-Behandlung (Philips Lumea) durchgeführt</label>
-    <div class="zonewrap" id="iplZones"></div>
-    <label class="row"><input type="checkbox" id="shaveToday"> Heute rasiert</label>
-    <div class="zonewrap" id="shaveZones"></div>
-
-    <div style="margin-top:14px;">
-      <button class="primary" onclick="saveDay()">Tag speichern &amp; prüfen</button>
+    <div class="flexrow" style="justify-content:space-between;margin-bottom:9px;">
+      <button class="tiny" onclick="shiftWeek(-1)">‹ Woche</button>
+      <span id="weekLabel" style="font-size:13px;font-weight:700;color:var(--accent-dark);"></span>
+      <button class="tiny" onclick="shiftWeek(1)">Woche ›</button>
     </div>
+    <div class="weekbar" id="weekBar"></div>
+    <div class="flexrow" style="margin-top:9px;">
+      <button class="tiny" onclick="goToday()">Heute</button>
+      <button class="tiny" onclick="fillWeek()">Ganze Woche mit Empfehlung füllen</button>
+      <button class="tiny" onclick="clearDay()">Diesen Tag leeren</button>
+    </div>
+    <div id="lowStockAlert" style="margin-top:8px;"></div>
   </div>
 
-  <div class="card" id="conflictCard" style="display:none;">
-    <h2>Prüfung für diesen Tag</h2>
-    <div id="conflictOutput"></div>
+  <div class="card">
+    <h2 id="dayTitle"></h2>
+    <div id="recoBox"></div>
+    <button class="secondary" style="width:100%;margin-top:8px;" onclick="applyReco()">✓ Empfehlung für diesen Tag übernehmen</button>
+  </div>
+
+  <div class="card">
+    <h2>Auswahl für diesen Tag</h2>
+    <small class="note">Nicht wählbare Produkte sind ausgegraut – der Grund steht direkt darunter. Geprüft wird gegen die anderen Tage in beide Richtungen, gegen IPL- und Rasurtermine und gegen die empfohlene Wochenmenge.</small>
+    <div id="slots" style="margin-top:12px;"></div>
+
+    <div class="slotbox">
+      <div class="sh">✨ IPL und Rasur</div>
+      <label class="pitem"><input type="checkbox" id="iplToday" onchange="onIplToggle()"> <span>IPL-Behandlung (Philips Lumea)</span></label>
+      <div class="zonewrap" id="iplZones"></div>
+      <label class="pitem"><input type="checkbox" id="shaveToday" onchange="onShaveToggle()"> <span>Rasur</span></label>
+      <div class="zonewrap" id="shaveZones"></div>
+    </div>
+
+    <div class="slotbox">
+      <div class="sh">📝 Notiz zum Tag</div>
+      <textarea id="dayNote" style="min-height:54px;" onchange="setNote(this.value)" placeholder="Hautzustand, Reizungen, Beobachtungen…"></textarea>
+    </div>
+
+    <button class="primary" id="doneBtn" onclick="toggleDone()"></button>
+    <small class="note" style="margin-top:5px;">Beim Abhaken als erledigt sinken die Füllstände der benutzten Produkte automatisch.</small>
+  </div>
+
+  <div class="card">
+    <h2>Prüfung dieses Tages</h2>
+    <div id="dayCheck"></div>
+  </div>
+
+  <div class="card">
+    <h2>Prüfung der ganzen Woche</h2>
+    <div id="weekCheck"></div>
+  </div>
+
+  <div class="card">
+    <details>
+      <summary style="font-weight:700;color:var(--accent-dark);cursor:pointer;font-size:15px;">Wochenvorlage bearbeiten</summary>
+      <small class="note" style="margin-top:8px;">Die Vorlage bestimmt, was an einem Wochentag standardmäßig vorgeschlagen wird, solange du für ein konkretes Datum nichts anderes einstellst. Die Empfehlung steht jeweils mit ⭐ ganz oben.</small>
+      <div id="templateBox" style="margin-top:10px;"></div>
+      <button class="tiny" style="margin-top:8px;" onclick="resetTemplate()">Vorlage auf Empfehlung zurücksetzen</button>
+    </details>
   </div>
 
   <div class="card">
     <h2>Geplante IPL-Termine</h2>
-    <small class="note">Trage hier auch <b>zukünftige</b> geplante IPL-Termine ein, damit die App dich rechtzeitig vor Wirkstoffen an diesen Zonen warnt.</small>
-    <div class="flexrow" style="margin-top:8px;">
-      <input type="date" id="plannedIplDate" style="max-width:170px;">
-      <div class="zonewrap" id="plannedIplZones"></div>
-      <button class="secondary" onclick="addPlannedIpl()">Termin hinzufügen</button>
-    </div>
-    <div id="plannedIplList" style="margin-top:10px;"></div>
-  </div>
-
-  <div class="card">
-    <h2>Verlauf (letzte 14 Tage)</h2>
-    <div id="historyList"></div>
-  </div>
-
-</section>
-
-<!-- ===================== TAB: WOCHENPLAN ===================== -->
-<section class="tab" id="tab-woche">
-  <div class="card">
-    <h2>Empfohlener Wochenplan</h2>
-    <p><small class="note">Ausgangsplan basierend auf deiner Haut (trocken, unrein, Rötungen/Rosazea-Tendenz, Keratosis Pilaris, Rücken-/Brustakne). Die Felder sind editierbar – trage Anpassungen direkt ein, sie werden automatisch gespeichert. Grundregel: <b>maximal ein „starker“ Wirkstoff pro Abend</b>, Ceramide/Hyaluronsäure/Sonnenschutz sind immer erlaubt.</small></p>
-    <div style="overflow-x:auto;">
-    <table id="weekTable"></table>
-    </div>
-  </div>
-  <div class="card">
-    <h3>Körper- &amp; Haar-Rhythmus (Grundmuster)</h3>
-    <ul>
-      <li><b>KP-Zonen (Oberarme, Oberschenkel):</b> täglich Urea-Creme nach dem Duschen; 2–3×/Woche Glycolic Acid abends (nicht am selben Tag wie IPL-Zone-Behandlung dort).</li>
-      <li><b>Bacne-Zonen (Rücken, Brust):</b> 3–4×/Woche Benzoylperoxid-Body-Wash kurz einwirken lassen und abspülen; an den übrigen Tagen milde Reinigung; Zink-Spot bei akuten Stellen als letzter Schritt.</li>
-      <li><b>Haare:</b> 2–3×/Woche Ansatz-Shampoo (Kérastase Spécifique Bain Divalent), an anderen Waschtagen Gloss Absolu/Frizz Dismiss für die Längen; täglich Kopfhautserum + 4–5 Min. Kopfhautmassage; 1×/Woche Kur (Olaplex No.6 länger einwirken lassen).</li>
-      <li><b>IPL (Beine/Achseln/Bikini):</b> 7 Tage vor &amp; nach der Behandlung keine Säuren/Retinoid/Vitamin C an dieser Zone; rasieren am Vortag/gleichen Tag; danach 48h SPF50 bei Sonnenexposition.</li>
-    </ul>
+    <input type="date" id="plannedIplDate">
+    <div class="zonewrap" id="plannedIplZones"></div>
+    <button class="secondary" style="width:100%;" onclick="addPlannedIpl()">Termin hinzufügen</button>
+    <div id="plannedIplList" style="margin-top:9px;"></div>
   </div>
 </section>
 
-<!-- ===================== TAB: PRODUKTE ===================== -->
+<!-- ================= PRODUKTE ================= -->
 <section class="tab" id="tab-produkte">
   <div class="card">
-    <h2>Produktbibliothek</h2>
-    <p><small class="note">Hier stehen deine vorhandenen Produkte sowie empfohlene Ergänzungen (Badge „empfohlen“). Sobald du ein empfohlenes Produkt gekauft hast, klicke „Jetzt vorhanden“ – erst dann erscheint es im Tages-Log.</small></p>
-    <div class="flexrow" style="margin-bottom:10px;">
-      <input type="text" id="filterProd" placeholder="Suchen…" oninput="renderProductList()">
-      <select id="filterBereich" onchange="renderProductList()">
-        <option value="">Alle Bereiche</option>
-        <option value="gesicht">Gesicht</option>
-        <option value="koerper">Körper</option>
-        <option value="haare">Haare</option>
-      </select>
-    </div>
-    <div id="productList" class="prodlist"></div>
-  </div>
-
-  <div class="card">
-    <h2>Neues Produkt hinzufügen</h2>
-    <div class="grid2">
-      <label>Name<input type="text" id="newProdName" placeholder="z.B. Produktname"></label>
-      <label>Bereich
-        <select id="newProdBereich">
-          <option value="gesicht">Gesicht</option>
-          <option value="koerper">Körper</option>
-          <option value="haare">Haare</option>
+    <h2>Produkte</h2>
+    <div class="flexrow">
+      <div style="flex:1;min-width:140px;">
+        <label class="fld">Gruppieren nach</label>
+        <select id="groupBy" onchange="renderProducts()">
+          <option value="art">Art</option>
+          <option value="zeit">Zeitpunkt</option>
+          <option value="marke">Marke</option>
+          <option value="bereich">Bereich</option>
+          <option value="zweck">Zweck</option>
+          <option value="zone">Zone</option>
+          <option value="fuellstand">Füllstand</option>
         </select>
-      </label>
+      </div>
+      <div style="flex:1;min-width:140px;">
+        <label class="fld">Suchen</label>
+        <input type="text" id="filterProd" placeholder="Name oder Marke…" oninput="renderProducts()">
+      </div>
     </div>
-    <h4>Wirkstoff-/Kategorie-Tags</h4>
-    <div class="zonewrap" id="newProdTags"></div>
-    <label style="margin-top:8px; display:block;">Zeitpunkt
-      <select id="newProdZeit">
-        <option value="AM">Morgens</option>
-        <option value="PM">Abends</option>
-        <option value="beides">Beides</option>
-        <option value="kur">Kur/gelegentlich</option>
-      </select>
-    </label>
-    <button class="primary" onclick="addCustomProduct()">Produkt hinzufügen</button>
+    <label class="pitem" style="margin-top:8px;"><input type="checkbox" id="showRecs" checked onchange="renderProducts()"> <span>Empfohlene Produkte mitanzeigen, die ich noch nicht habe</span></label>
+    <div id="productList" style="margin-top:8px;"></div>
+  </div>
+
+  <div class="card">
+    <h2>Produkt hinzufügen</h2>
+    <label class="fld">Name</label><input type="text" id="npName">
+    <label class="fld">Marke</label><input type="text" id="npMarke">
+    <div class="flexrow">
+      <div style="flex:1;min-width:130px;"><label class="fld">Bereich</label>
+        <select id="npBereich" onchange="fillArtOptions()">
+          <option value="gesicht">Gesicht</option><option value="koerper">Körper</option><option value="haare">Haare</option>
+        </select></div>
+      <div style="flex:1;min-width:130px;"><label class="fld">Art</label><select id="npArt"></select></div>
+    </div>
+    <label class="fld">Zeitpunkt</label>
+    <select id="npZeit"><option value="AM">Morgens</option><option value="PM">Abends</option>
+      <option value="beides">Beides</option><option value="kur">Kur / gelegentlich</option></select>
+    <label class="fld">Wirkstoffe und Eigenschaften</label>
+    <div class="zonewrap" id="npTags" style="margin-left:0;"></div>
+    <label class="fld">Zweck</label>
+    <div class="zonewrap" id="npZweck" style="margin-left:0;"></div>
+    <button class="primary" onclick="addProduct()">Hinzufügen</button>
   </div>
 </section>
 
-<!-- ===================== TAB: EMPFEHLUNGEN ===================== -->
-<section class="tab" id="tab-empfehlungen">
+<!-- ================= EINKAUF ================= -->
+<section class="tab" id="tab-einkauf">
   <div class="card">
-    <h2>Deine vorhandenen Produkte – Einschätzung</h2>
-    <div style="overflow-x:auto;"><table id="assessTable"></table></div>
+    <h2>Einkaufsliste</h2>
+    <small class="note">Automatisch befüllt: alles unter 20 Prozent Füllstand und empfohlene Produkte, die du noch nicht hast. Abhaken setzt vorhandene Produkte auf voll und empfohlene auf vorhanden.</small>
+    <div id="shopList" style="margin-top:11px;"></div>
   </div>
   <div class="card">
-    <h2>Empfohlene Ergänzungen (neu kaufen)</h2>
-    <div style="overflow-x:auto;"><table id="newRecTable"></table></div>
-    <p><small class="note">Preise sind ungefähre Richtwerte (Stand deiner eigenen Recherche/Marktpreise) und können abweichen.</small></p>
-  </div>
-  <div class="card">
-    <h2>Darmgesundheit – was wirklich hilft</h2>
-    <ul>
-      <li><b>Fermentierte Lebensmittel täglich</b> (Kefir, Naturjoghurt, Kimchi, Sauerkraut) – in einer Stanford-Studie über 10 Wochen mit messbar mehr Mikrobiom-Vielfalt und weniger Entzündungsmarkern.</li>
-      <li><b>Ballaststoffreiche, niedrig-glykämische Ernährung</b> (Gemüse, Vollkorn, Hülsenfrüchte, wenig Zucker/stark Verarbeitetes) – in einer randomisierten Studie mit spürbarer Akne-Besserung verbunden.</li>
-      <li><b>Probiotikum, Mehrstamm-Präparat</b> (z.B. mit <i>Lactobacillus plantarum</i>, <i>L. paracasei</i>, <i>Bifidobacterium lactis</i>), 4–12 Wochen testen – Meta-Analysen zeigen moderate Reduktion entzündlicher Akne.</li>
-      <li><b>Omega-3</b> (ca. 1000–2000 mg EPA/DHA täglich, Fisch- oder Algenöl) – Mangel wird mit Akne in Verbindung gebracht.</li>
-      <li><b>Zink bei Bedarf</b> (z.B. 15–30 mg Zinkgluconat/Tag) – moderate Evidenz bei entzündlicher Akne; vorher mit Arzt/Ärztin absprechen (Nebenwirkungen, Wechselwirkungen möglich).</li>
-      <li><b>Nicht wissenschaftlich belegt:</b> „Leaky-Gut“-Detox-Kuren, Darmreinigungen, exotische Wundermittel-Pulver – „Leaky Gut Syndrome“ gilt laut aktueller Forschung nicht als eigenständige, belegte Diagnose. Geld lieber in Ernährung/Probiotika investieren.</li>
-    </ul>
+    <h2>Eigenen Eintrag hinzufügen</h2>
+    <div class="flexrow">
+      <input type="text" id="manualShop" placeholder="z. B. Waschlappen" style="flex:1;min-width:150px;">
+      <button class="secondary" onclick="addManualShop()">Hinzufügen</button>
+    </div>
   </div>
 </section>
 
-<!-- ===================== TAB: WISSEN ===================== -->
+<!-- ================= CHECK ================= -->
+<section class="tab" id="tab-check">
+  <div class="card">
+    <h2>Produkt-Check</h2>
+    <small class="note">Gib einen Produktnamen ein und, wenn du sie hast, die Inhaltsstoffliste von der Verpackung. Geprüft wird gegen dein Profil: trockene, unreine Haut mit Rötungsneigung, Keratosis Pilaris, Rücken- und Brustakne, IPL-Nutzung.</small>
+    <label class="fld">Produktname</label>
+    <input type="text" id="chkName" placeholder="Marke und Produkt">
+    <label class="fld">Inhaltsstoffe (optional, aber empfohlen)</label>
+    <textarea id="chkInci" placeholder="Aqua, Glycerin, Niacinamide, …"></textarea>
+    <button class="primary" onclick="runCheck()">Produkt bewerten</button>
+    <div id="checkOut" style="margin-top:13px;"></div>
+  </div>
+  <div class="card">
+    <details>
+      <summary style="font-weight:600;color:var(--accent-dark);cursor:pointer;">Echte KI zusätzlich verbinden (optional)</summary>
+      <div style="margin-top:9px;">
+        <small class="note">Der Check oben läuft komplett auf deinem Gerät. Wenn du zusätzlich eine echte KI befragen willst, kannst du hier einen eigenen API-Schlüssel von Anthropic hinterlegen. Der Schlüssel bleibt in deinem Browser, jede Frage kostet ein paar Cent über dein eigenes Konto.</small>
+        <label class="fld">API-Schlüssel</label>
+        <input type="password" id="aiKey" placeholder="sk-ant-…" onchange="persist()">
+        <label class="fld">Modell</label>
+        <input type="text" id="aiModel" onchange="persist()">
+        <button class="secondary" style="width:100%;margin-top:9px;" onclick="askAI()">KI zum Produkt oben befragen</button>
+        <div id="aiOut" style="margin-top:11px;"></div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ================= WISSEN ================= -->
 <section class="tab" id="tab-wissen">
   <div class="card">
-    <h2>Wirkstoff-Konfliktregeln</h2>
-    <p><small class="note">Die meisten alten „Inkompatibilitäts“-Mythen (z.B. pH-Wert-Behauptungen) sind widerlegt. Das eigentliche Risiko ist meist <b>additive Reizung/Barriereschaden</b> – besonders relevant bei Rötungsneigung/Rosazea-Tendenz.</small></p>
+    <h2>Wochenmengen und Abstände</h2>
+    <small class="note">Diese Grenzen steuern, welche Produkte an einem Tag wählbar sind.</small>
+    <div style="overflow-x:auto;margin-top:9px;"><table id="limitTable"></table></div>
+  </div>
+  <div class="card">
+    <h2>Wirkstoff-Regeln für denselben Tag</h2>
     <div style="overflow-x:auto;"><table id="ruleTable"></table></div>
   </div>
-
   <div class="card">
-    <h2>IPL / Philips Lumea (nur Körper: Beine, Achseln, Bikini)</h2>
+    <h2>IPL und Philips Lumea (nur Beine, Achseln, Bikini)</h2>
     <ul>
-      <li><b>7 Tage vorher &amp; nachher:</b> keine Retinoide, Säuren (AHA/BHA), Vitamin C oder sonstige Exfolianten an der behandelten Zone.</li>
-      <li><b>4–6 Wochen vorher &amp; nachher:</b> keine Sonnenbräunung/Solarium der behandelten Areale; nie bei Sonnenbrand behandeln.</li>
-      <li><b>Nach der Behandlung:</b> 24–48h kein heißes Baden/Sauna, keine parfümierten Cremes; SPF 50 für 48h, danach 2 Wochen SPF 30+.</li>
-      <li><b>Rasur:</b> vorher rasieren (keine Enthaarungscreme, kein Wachs), damit kein Haar an der Oberfläche verbrennt – idealerweise am Vortag oder gleichen Tag.</li>
-      <li>Diese Regeln gelten laut Herstellerangaben nur eingeschränkt konkret zu Wirkstoffpausen – die „7-Tage-Regel“ stammt aus klinischen IPL-Protokollen und wird hier als sichere Vorsichts-Grundlage verwendet.</li>
+      <li>Sieben Tage vorher und nachher keine Retinoide, Säuren oder Vitamin C an der behandelten Zone.</li>
+      <li>Vier bis sechs Wochen vorher und nachher keine Bräunung der behandelten Areale, nie auf Sonnenbrand.</li>
+      <li>Nach der Behandlung 24 bis 48 Stunden kein heißes Baden, keine parfümierten Cremes, SPF 50 für 48 Stunden.</li>
+      <li>Vorher rasieren, kein Wachs und keine Enthaarungscreme, am Vortag oder am selben Tag.</li>
+    </ul>
+    <small class="note">Die Sieben-Tage-Regel stammt aus klinischen IPL-Protokollen. Philips selbst nennt kein exaktes Wirkstoff-Fenster, deshalb ist sie hier als Vorsichtsgrundlage hinterlegt.</small>
+  </div>
+  <div class="card">
+    <h2>Rasur</h2>
+    <ul>
+      <li>Vor der Rasur keine Retinoide oder Säuren auf der Zone.</li>
+      <li>Nach der Rasur mindestens 24 bis 48 Stunden keine Retinoide, Säuren, Vitamin C oder Benzoylperoxid dort.</li>
+      <li>Danach parfümfrei und beruhigend pflegen: Panthenol, Ceramide, Hyaluronsäure.</li>
     </ul>
   </div>
-
   <div class="card">
-    <h2>Rasur allgemein</h2>
+    <h2>Keratosis Pilaris</h2>
+    <p>Sanftes Peeling, nicht schrubben, dann ein Keratolytikum wie Milchsäure, Glycolsäure oder Urea, danach innerhalb von fünf Minuten reichhaltig eincremen. Studien zeigen keinen klaren Sieger-Wirkstoff, hochprozentige Urea-Cremes ab 20 Prozent schnitten in kontrollierten Untersuchungen gut ab.</p>
+  </div>
+  <div class="card">
+    <h2>Rücken- und Brustakne</h2>
+    <p>Belegt wirksam sind Salicylsäure als Leave-on und Benzoylperoxid als Waschprodukt, 60 bis 120 Sekunden einwirken lassen und abspülen. Beide sind vergleichbar wirksam, Benzoylperoxid wirkt zusätzlich antibakteriell. An Zonen mit Keratosis Pilaris und Akne zugleich die Wirkstoffe abwechseln statt stapeln.</p>
+  </div>
+  <div class="card">
+    <h2>Haare und Kopfhaut</h2>
     <ul>
-      <li>Vor der Rasur: keine Retinoide/Säuren auf der Zone (erhöhtes Mikroverletzungs-/Reizrisiko durch die Klinge).</li>
-      <li>Nach der Rasur: mind. <b>24–48h</b> keine Retinoide, AHA/BHA, Vitamin C oder Benzoylperoxid auf der frisch rasierten Zone.</li>
-      <li>Danach sinnvoll: parfümfreie, beruhigende Pflege (Panthenol, Ceramide, Hyaluronsäure), keine Duftstoffe/Alkohol.</li>
+      <li>Mischkopfhaut getrennt behandeln: leichtes Shampoo am Ansatz, reichhaltige Pflege erst ab Ohrhöhe.</li>
+      <li>Kopfhautmassage vier bis fünf Minuten täglich. Kleine Studien zeigen dickeres Haar, das Risiko ist null.</li>
+      <li>Aminexil in Kérastase Genesis stützt sich überwiegend auf herstellereigene Studien. Minoxidil ist der einzige Wirkstoff mit starker unabhängiger Evidenz.</li>
+      <li>Koffein-Tonics haben einen plausiblen Mechanismus, aber eine dünne klinische Datenlage.</li>
     </ul>
   </div>
-
   <div class="card">
-    <h2>Keratosis Pilaris (KP)</h2>
-    <p>Sanftes Peeling (Waschlappen, nicht schrubben) + Keratolytikum (Milch-/Glycolsäure, Urea, ggf. Salicylsäure) + danach innerhalb von 5 Minuten reichhaltig eincremen. Studien zeigen keinen klaren „Sieger“-Wirkstoff, aber gute Wirkung durch regelmäßige, milde chemische Exfoliation + hochprozentige Urea-Creme (Studien zu 20% Urea zeigen signifikante Besserung).</p>
-  </div>
-
-  <div class="card">
-    <h2>Rücken-/Brustakne (Bacne)</h2>
-    <p>Belegt wirksam: <b>Salicylsäure</b> (Leave-on) und <b>Benzoylperoxid</b> (Wash-off, 60–120 Sek. einwirken lassen, dann abspülen) – vergleichbare Wirksamkeit, BPO zusätzlich antibakteriell. An Zonen mit KP <b>und</b> Akne gleichzeitig (z.B. Oberarme): Wirkstoffe alternieren statt gleichzeitig auftragen.</p>
-  </div>
-
-  <div class="card">
-    <h2>Haarwachstum &amp; Kopfhaut – was die Studienlage zeigt</h2>
+    <h2>Darmgesundheit</h2>
     <ul>
-      <li><b>Kopfhautmassage</b> (4–5 Min./Tag): kleine Studien zeigen messbar dickeres Haar; risikofrei, kostenlos – lohnt sich beim Auftragen des Kopfhautserums.</li>
-      <li><b>Aminexil</b> (in Kérastase Genesis): patentierter Wirkstoff mit v.a. herstellereigenen Studien – kann als Kur unterstützend sinnvoll sein, aber unabhängige Evidenz ist begrenzt.</li>
-      <li><b>Minoxidil</b> ist der einzige Wirkstoff mit starker, unabhängiger klinischer Evidenz bei Haarausfall/-verdünnung – falls Genesis-Serum nicht ausreicht, wäre das (rezeptfrei in der Apotheke, ärztliche Rücksprache empfohlen) eine Option mit besserer Evidenzlage.</li>
-      <li><b>Koffein-Tonics:</b> plausibler Mechanismus (Laborstudien), aber wenige robuste Studien am Menschen – eher unterstützend, nicht als Hauptmaßnahme.</li>
-      <li><b>Mischkopfhaut (fettige Wurzeln, trockene Längen):</b> Ansatz und Längen getrennt behandeln – leichtes, klärendes Shampoo am Ansatz, reichhaltige Pflege nur ab Ohrhöhe.</li>
+      <li>Täglich fermentierte Lebensmittel wie Kefir, Naturjoghurt, Kimchi oder Sauerkraut. In einer Stanford-Studie über zehn Wochen stieg die Mikrobiom-Vielfalt, Entzündungsmarker sanken.</li>
+      <li>Ballaststoffreich und niedrig-glykämisch essen. In einer randomisierten Studie besserte sich die Akne.</li>
+      <li>Mehrstamm-Probiotikum mit L. plantarum, L. paracasei und B. lactis, vier bis zwölf Wochen testen.</li>
+      <li>Omega-3 etwa 1000 bis 2000 mg EPA und DHA täglich.</li>
+      <li>Zink 15 bis 30 mg bei entzündlicher Akne, vorher ärztlich abklären.</li>
+      <li>Ohne Beleg: Detox-Kuren, Darmreinigungen und Leaky-Gut-Programme.</li>
     </ul>
   </div>
-
   <div class="card">
-    <h2>Über „leonxskincare“</h2>
-    <p>Leon (@xskincare) ist ein deutschsprachiger Skinfluencer (Instagram/TikTok/YouTube, u.a. Auftritte bei WDR „Kölner Treff“, SAT.1, OMR-Podcast), dessen Philosophie „Skincare für alle zugänglich machen“ ist – wirkstoffbasiert statt Trend-getrieben, mit Fokus auf Hautbarriere, Sonnenschutz und sanfte Exfoliation. Häufig genannte Marken/Produkte in seinen Inhalten: Transparent Lab, Nø Cosmetics, Theramid (u.a. Azelainsäure „AZID“, Ceramid-Treatment), Acnemy, Cosrx, Purito, Numbuzin – das deckt sich stark mit deinem bereits vorhandenen Produktsortiment. Die Empfehlungen in dieser App orientieren sich an dieser wirkstoffbasierten, barriereschonenden Linie und sind zusätzlich mit dermatologischen Quellen/Studien abgeglichen.</p>
+    <h2>Zu leonxskincare</h2>
+    <p>Leon (@xskincare) ist ein deutschsprachiger Skinfluencer mit wirkstoffbasiertem, barriereschonendem Ansatz: Sonnenschutz, sanfte Exfoliation und Barrierepflege statt Trendprodukte. Häufig genannte Marken sind Transparent Lab, Nø Cosmetics, Theramid, Acnemy, Cosrx, Purito und Numbuzin, also weitgehend das, was du ohnehin besitzt. Die Empfehlungen hier folgen dieser Linie und sind mit dermatologischen Quellen abgeglichen.</p>
   </div>
 </section>
 
-<!-- ===================== TAB: DATEN ===================== -->
+<!-- ================= DATEN ================= -->
 <section class="tab" id="tab-daten">
   <div class="card">
     <h2>Speicherung</h2>
     <p id="storageStatus"></p>
-    <p>Zusätzliche Sicherung (empfohlen vor einem Handy-/Browserwechsel):</p>
     <div class="flexrow">
       <button class="secondary" onclick="exportData()">💾 Sicherungsdatei erstellen</button>
       <button class="tiny" onclick="clearAllData()">Alle Daten löschen</button>
     </div>
-    <label style="margin-top:12px; display:block;">Sicherungsdatei laden
-      <input type="file" id="importFile" accept="application/json" onchange="importData(event)">
-    </label>
+    <label class="fld">Sicherungsdatei laden</label>
+    <input type="file" id="importFile" accept="application/json" onchange="importData(event)">
     <p id="importStatus"></p>
   </div>
-
   <div class="card">
-    <h3>So legst du die App aufs Handy</h3>
-    <p><b>iPhone (Safari):</b> Datei aus dem Chat öffnen → Teilen-Symbol → „Zum Home-Bildschirm“. Danach startet die App wie eine normale App.</p>
-    <p><b>Android (Chrome):</b> Datei öffnen → Menü (drei Punkte) → „Zum Startbildschirm hinzufügen“.</p>
-    <p><small class="note">Tipp: Damit die Datei dauerhaft verfügbar ist, speichere sie auf dem Handy (z.B. in „Dateien“ / Google Drive) und öffne sie von dort. Deine Einträge liegen im Browser-Speicher und bleiben erhalten, solange du denselben Browser nutzt und die Browserdaten nicht löschst.</small></p>
-  </div>
-  <div class="card">
-    <h3>Was wird gespeichert?</h3>
-    <ul>
-      <li>Tages-Log (verwendete Produkte, Zonen, IPL/Rasur-Einträge)</li>
-      <li>Geplante IPL-Termine</li>
-      <li>Von dir hinzugefügte eigene Produkte &amp; als „vorhanden“ markierte Empfehlungen</li>
-      <li>Anpassungen am Wochenplan</li>
-    </ul>
+    <h2>Hautprofil</h2>
+    <div id="profileBox"></div>
   </div>
 </section>
 
 </main>
-<footer>Erstellt als persönlicher Pflegeplan – ersetzt keine ärztliche/dermatologische Beratung, insbesondere bei Rosazea-Tendenz, KP und Akne im Verlauf beobachten und bei Verschlechterung eine Hautärztin/einen Hautarzt konsultieren.</footer>
+<footer>Persönlicher Pflegeplan – ersetzt keine dermatologische Beratung. Bei anhaltenden Rötungen oder Verschlechterung bitte ärztlich abklären lassen.</footer>
 
 <script>
-/* ============ Grunddaten ============ */
+"use strict";
 
-const ZONES = ["Beine","Achseln","Bikini/Intimbereich","Rücken","Brust","Arme","Sonstiges"];
-const IPL_ZONES = ["Beine","Achseln","Bikini/Intimbereich"]; // Lumea gilt nur für Körper
-const ACTIVE_TAGS = ["retinoid","aha","bha","vitc","niacinamide","azelainsaeure","bpo","zink"];
+/* ==================================================================
+   STAMMDATEN
+   ================================================================== */
+const ZONES = ["Gesicht","Hals/Dekolleté","Rücken","Brust","Arme","Beine","Achseln","Bikini/Intimbereich"];
+const IPL_ZONES = ["Beine","Achseln","Bikini/Intimbereich"];
+const KP_ZONES = ["Arme","Beine"];
+const BACNE_ZONES = ["Rücken","Brust"];
+const BODY_ZONES = ["Rücken","Brust","Arme","Beine","Achseln","Bikini/Intimbereich"];
+function isBodyProduct(p){ return p.bereich==="koerper" || (p.zonen||[]).some(z=>BODY_ZONES.indexOf(z)>=0); }
+
+const ACTIVE_TAGS = ["retinoid","aha","bha","vitc","azelainsaeure","bpo","zink","urea"];
+const STRONG_TAGS = ["retinoid","aha","bha","bpo"];
 
 const TAG_LABELS = {
-  reiniger:"Reiniger", feuchtigkeit:"Feuchtigkeit", aha:"AHA (Glycol-/Milchsäure)", bha:"BHA (Salicylsäure)",
+  reiniger:"Reiniger", feuchtigkeit:"Feuchtigkeit", aha:"AHA-Säure", bha:"BHA / Salicylsäure",
   retinoid:"Retinoid", vitc:"Vitamin C", niacinamide:"Niacinamid", azelainsaeure:"Azelainsäure",
   bpo:"Benzoylperoxid", ceramide:"Ceramide", ha:"Hyaluronsäure", zink:"Zink", urea:"Urea",
-  sunscreen:"Sonnenschutz", oel:"Öl", "leave-in":"Leave-in", "spot-treatment":"Spot-Treatment",
-  "anti-haarausfall":"Anti-Haarausfall", porenverfeinerend:"Porenverfeinernd", mattierend:"Mattierend",
-  conditioner:"Conditioner", "anti-frizz":"Anti-Frizz", "bond-repair":"Bond-Repair", drogerie:"Drogerie",
-  exfoliant:"Exfoliant"
+  sunscreen:"Sonnenschutz", oel:"Öl", leavein:"Leave-in", spot:"Spot-Treatment",
+  antichute:"Anti-Haarausfall", mattierend:"Mattierend", bondrepair:"Bond-Repair", antifrizz:"Anti-Frizz",
+  panthenol:"Panthenol", exfoliant:"Exfoliant"
 };
-
-// Konfliktregeln: sortiertes Tag-Paar -> {severity, text}
-const CONFLICT_RULES = [
-  {a:"retinoid", b:"aha", sev:"warn", text:"Retinoid + AHA (Glycol-/Milchsäure): nicht am selben Abend – additive Reizung. Abwechselnd anwenden."},
-  {a:"retinoid", b:"bha", sev:"warn", text:"Retinoid + BHA (Salicylsäure): nicht am selben Abend – additive Reizung. Abwechselnd anwenden."},
-  {a:"retinoid", b:"azelainsaeure", sev:"info", text:"Retinoid + Azelainsäure: kombinierbar, aber bei Rötungsneigung lieber an unterschiedlichen Abenden."},
-  {a:"retinoid", b:"bpo", sev:"info", text:"Retinoid + Benzoylperoxid: sicherheitshalber zeitversetzt (z.B. BPO morgens, Retinoid abends)."},
-  {a:"aha", b:"bha", sev:"info", text:"AHA + BHA: beide exfolieren – zusammen erhöhtes Reizrisiko, besonders bei Rötungsneigung. Lieber eins pro Abend."},
-  {a:"aha", b:"azelainsaeure", sev:"info", text:"AHA + Azelainsäure: möglich, aber Überexfoliation im Blick behalten – ggf. abwechseln."},
-  {a:"bha", b:"azelainsaeure", sev:"info", text:"BHA + Azelainsäure: möglich, aber Überexfoliation im Blick behalten – ggf. abwechseln."},
-  {a:"bpo", b:"vitc", sev:"warn", text:"Benzoylperoxid + Vitamin C: BPO kann Ascorbinsäure oxidieren/inaktivieren – zeitversetzt anwenden, nicht gleichzeitig."},
-  {a:"aha", b:"bpo", sev:"info", text:"AHA + Benzoylperoxid (Körper): beide reizend/exfolierend – nicht auf derselben Zone am selben Tag."},
-  {a:"bha", b:"bpo", sev:"info", text:"BHA + Benzoylperoxid (Körper): beide reizend/exfolierend – nicht auf derselben Zone am selben Tag."}
+const ART_LABELS = {
+  reiniger:"Reiniger", toner:"Toner und Exfoliant", serum:"Serum", creme:"Creme und Feuchtigkeit",
+  spf:"Sonnenschutz", spot:"Spot- und Maskenbehandlung",
+  koerperreinigung:"Körperreinigung", koerperpflege:"Körperpflege", koerperspot:"Körper-Spot",
+  shampoo:"Shampoo", conditioner:"Conditioner", haarkur:"Haarkur", leavein:"Leave-in und Öl",
+  kopfhaut:"Kopfhautpflege", sonstiges:"Sonstiges"
+};
+const ART_BY_BEREICH = {
+  gesicht:["reiniger","toner","serum","creme","spf","spot","sonstiges"],
+  koerper:["koerperreinigung","koerperpflege","koerperspot","sonstiges"],
+  haare:["shampoo","conditioner","haarkur","leavein","kopfhaut","sonstiges"]
+};
+const ZWECK_LABELS = {
+  reinigung:"Reinigung", feuchtigkeit:"Feuchtigkeit", barriere:"Barriere", unreinheiten:"Unreinheiten",
+  roetungen:"Rötungen", exfoliation:"Exfoliation", sonnenschutz:"Sonnenschutz", kp:"Keratosis Pilaris",
+  bacne:"Rücken-/Brustakne", haarwachstum:"Haarwachstum", glanz:"Glanz", frizz:"Frizz", pigment:"Pigmentflecken"
+};
+const PROFILE = [
+  "Trockene Haut mit Unreinheiten",
+  "Rötungsneigung, Rosazea-Tendenz",
+  "Keratosis Pilaris an Armen und Beinen",
+  "Unreinheiten an Rücken und Brust",
+  "IPL-Haarentfernung an Beinen, Achseln, Bikinizone",
+  "Kopfhaut trocken, fettet aber schnell nach",
+  "Ziel: längeres, gesünderes Haar",
+  "Preisniveau mittel bis gehoben"
 ];
-// Niacinamid + Vitamin C: bewusst KEIN Konflikt (alter Mythos, wissenschaftlich widerlegt) – kein Eintrag nötig.
 
-function ruleFor(t1,t2){
-  return CONFLICT_RULES.find(r => (r.a===t1&&r.b===t2)||(r.a===t2&&r.b===t1));
+/* Regeln für denselben Tag */
+const CONFLICT_RULES = [
+  {a:"retinoid",b:"aha",sev:"stop",text:"Retinoid und AHA-Säure nicht am selben Abend – die Reizung addiert sich."},
+  {a:"retinoid",b:"bha",sev:"stop",text:"Retinoid und Salicylsäure nicht am selben Abend – additive Reizung."},
+  {a:"retinoid",b:"azelainsaeure",sev:"warn",text:"Retinoid und Azelainsäure am selben Abend sind bei Rötungsneigung zu viel."},
+  {a:"retinoid",b:"bpo",sev:"warn",text:"Retinoid und Benzoylperoxid zeitversetzt anwenden, nicht zusammen."},
+  {a:"aha",b:"bha",sev:"warn",text:"AHA und BHA zusammen bedeuten doppelte Exfoliation – nur eins pro Abend."},
+  {a:"aha",b:"azelainsaeure",sev:"warn",text:"AHA und Azelainsäure zusammen überexfolieren leicht."},
+  {a:"bha",b:"azelainsaeure",sev:"warn",text:"BHA und Azelainsäure zusammen überexfolieren leicht."},
+  {a:"bpo",b:"vitc",sev:"stop",text:"Benzoylperoxid oxidiert Vitamin C – nicht gleichzeitig."},
+  {a:"aha",b:"bpo",sev:"stop",text:"AHA und Benzoylperoxid nicht am selben Tag auf derselben Zone."},
+  {a:"bha",b:"bpo",sev:"stop",text:"BHA und Benzoylperoxid nicht am selben Tag auf derselben Zone."}
+];
+function ruleFor(t1,t2){return CONFLICT_RULES.find(r=>(r.a===t1&&r.b===t2)||(r.a===t2&&r.b===t1));}
+
+/* Wochenmengen und Mindestabstände.
+   minDiff = kleinster erlaubter Abstand in Tagen zwischen zwei Anwendungstagen. */
+const LIMITS = [
+  {key:"retinoid", label:"Retinoid im Gesicht", tags:["retinoid"], scope:"gesicht", maxWeek:3, minDiff:2,
+   why:"Retinoide brauchen Regenerationszeit. Öfter als jeden zweiten Abend reizt bei trockener Haut mit Rötungsneigung."},
+  {key:"saeure_gesicht", label:"Säure im Gesicht", tags:["aha","bha"], scope:"gesicht", maxWeek:2, minDiff:2,
+   why:"Chemische Exfoliation im Gesicht höchstens zweimal pro Woche, sonst leidet die Barriere."},
+  {key:"aktiv_gesicht", label:"Aktive Abende im Gesicht", tags:["retinoid","aha","bha"], scope:"gesicht", maxWeek:4, minDiff:0,
+   why:"Mehr als vier Wirkstoff-Abende pro Woche sind bei deinem Hauttyp zu viel."},
+  {key:"azelain", label:"Azelainsäure", tags:["azelainsaeure"], scope:"gesicht", maxWeek:7, minDiff:0,
+   why:"Azelainsäure ist gut verträglich und darf täglich."},
+  {key:"vitc", label:"Vitamin C", tags:["vitc"], scope:"gesicht", maxWeek:7, minDiff:0,
+   why:"Vitamin C darf täglich, morgens."},
+  {key:"bpo", label:"Benzoylperoxid am Körper", tags:["bpo"], scope:"koerper", maxWeek:5, minDiff:0,
+   why:"Als Waschprodukt drei- bis fünfmal pro Woche, öfter trocknet unnötig aus."},
+  {key:"saeure_koerper", label:"Säure am Körper", tags:["aha","bha"], scope:"koerper", maxWeek:3, minDiff:2,
+   why:"Gegen Keratosis Pilaris reichen zwei bis drei Anwendungen pro Woche mit einem Tag Pause dazwischen."}
+];
+const CROSS_LIMITS = [
+  {a:"retinoid", b:"saeure_gesicht", minDiff:2,
+   text:"Zwischen einem Retinoid-Abend und einem Säure-Abend im Gesicht sollte mindestens ein freier Tag liegen."}
+];
+function limitsForProduct(p, scope){
+  return LIMITS.filter(L=>L.scope===scope && (p.tags||[]).some(t=>L.tags.indexOf(t)>=0));
 }
 
-/* ============ Produktbibliothek ============ */
-// status: 'vorhanden' | 'empfohlen'
-let PRODUCTS = [
-  {id:"p1", name:"Kérastase Gloss Absolu Bain Hydra Glaze", bereich:"haare", tags:["reiniger","feuchtigkeit"], zeit:"kur", status:"vorhanden"},
-  {id:"p2", name:"Redken Frizz Dismiss Shampoo", bereich:"haare", tags:["reiniger","anti-frizz"], zeit:"kur", status:"vorhanden"},
-  {id:"p2b", name:"Redken Frizz Dismiss Conditioner", bereich:"haare", tags:["conditioner","anti-frizz"], zeit:"kur", status:"vorhanden"},
-  {id:"p3", name:"Numbuzin No.1 Pure & Full Calming Cleanser", bereich:"gesicht", tags:["reiniger"], zeit:"beides", status:"vorhanden"},
-  {id:"p4", name:"Olaplex No.6", bereich:"haare", tags:["leave-in","bond-repair"], zeit:"kur", status:"vorhanden"},
-  {id:"p5", name:"Redken All Soft Heavy Cream", bereich:"haare", tags:["leave-in","feuchtigkeit"], zeit:"kur", status:"vorhanden"},
-  {id:"p6", name:"Schauma Sprüh-Conditioner Feuchtigkeit & Glanz", bereich:"haare", tags:["leave-in","drogerie"], zeit:"kur", status:"vorhanden", notiz:"Aufbrauchen, nicht nachkaufen – siehe Empfehlungen."},
-  {id:"p7", name:"Acnemy Zitmasc", bereich:"gesicht", tags:["spot-treatment"], zeit:"PM", status:"vorhanden"},
-  {id:"p8", name:"The Ordinary Glycolic Acid 7% Toning Solution", bereich:"gesicht", tags:["aha"], zeit:"PM", status:"vorhanden"},
-  {id:"p9", name:"The Ordinary Hyaluronic Acid", bereich:"gesicht", tags:["ha"], zeit:"beides", status:"vorhanden"},
-  {id:"p10", name:"The Ordinary Lactic Acid", bereich:"gesicht", tags:["aha"], zeit:"PM", status:"vorhanden"},
-  {id:"p11", name:"Theramid A Retinyl Retinoate", bereich:"gesicht", tags:["retinoid"], zeit:"PM", status:"vorhanden"},
-  {id:"p12", name:"Theramid Ceramide Treatment", bereich:"gesicht", tags:["ceramide"], zeit:"PM", status:"vorhanden"},
-  {id:"p13", name:"Theramid AZID (Azelainsäure)", bereich:"gesicht", tags:["azelainsaeure"], zeit:"PM", status:"vorhanden"},
-  {id:"p14", name:"Transparent Lab Lightweight Sunscreen SPF50+", bereich:"gesicht", tags:["sunscreen"], zeit:"AM", status:"vorhanden"},
-  {id:"p15", name:"Transparent Lab Pure Glycerin Face Serum", bereich:"gesicht", tags:["ha","feuchtigkeit"], zeit:"beides", status:"vorhanden"},
-  {id:"p16", name:"Transparent Lab Oil Based Cleanser", bereich:"gesicht", tags:["reiniger","oel"], zeit:"PM", status:"vorhanden"},
-  {id:"p17", name:"Transparent Lab Barrier Restoring Hydrating Cream", bereich:"gesicht", tags:["ceramide","feuchtigkeit"], zeit:"beides", status:"vorhanden"},
-  {id:"p18", name:"Transparent Lab Niacinamide Glow Cream", bereich:"gesicht", tags:["niacinamide"], zeit:"beides", status:"vorhanden"},
-  {id:"p19", name:"No Cosmetics Poreminimizing Serum", bereich:"gesicht", tags:["porenverfeinerend"], zeit:"beides", status:"vorhanden"},
-  {id:"p20", name:"No Cosmetics Vitamin C Serum", bereich:"gesicht", tags:["vitc"], zeit:"AM", status:"vorhanden"},
-  {id:"p21", name:"No Cosmetics 120h mattierende Feuchtigkeitscreme", bereich:"gesicht", tags:["feuchtigkeit","mattierend"], zeit:"AM", status:"vorhanden"},
-  {id:"p22", name:"No Cosmetics Ultimate Vitamin A Cream", bereich:"gesicht", tags:["retinoid"], zeit:"PM", status:"vorhanden", notiz:"Zweites Retinoid-Produkt – nie zusammen mit Theramid A am selben Abend verwenden."},
-  {id:"p23", name:"Balea sanfter Reinigungsschaum", bereich:"koerper", tags:["reiniger"], zeit:"beides", status:"vorhanden"},
-  {id:"p24", name:"Mixa Pflegecreme 10% Urea Cica Repair", bereich:"koerper", tags:["urea"], zeit:"beides", status:"vorhanden"},
-  {id:"p25", name:"Glysolid Hautbalsam", bereich:"koerper", tags:["feuchtigkeit"], zeit:"beides", status:"vorhanden"},
-  {id:"p26", name:"Zinksalbe", bereich:"koerper", tags:["zink"], zeit:"PM", status:"vorhanden"},
-  {id:"p27", name:"dm Balea Zinkspray", bereich:"koerper", tags:["zink"], zeit:"PM", status:"vorhanden"},
-  {id:"p28", name:"Kérastase Genesis Sérum (Anti-Chute)", bereich:"haare", tags:["anti-haarausfall"], zeit:"beides", status:"vorhanden"},
+/* ==================================================================
+   PRODUKTE
+   ================================================================== */
+const DEFAULT_PRODUCTS = [
+  {id:"p01",name:"No.1 Pure & Full Calming Cleanser",marke:"Numbuzin",bereich:"gesicht",art:"reiniger",tags:["reiniger"],zweck:["reinigung","roetungen"],zeit:"beides",zonen:["Gesicht"],status:"vorhanden",fuell:80},
+  {id:"p02",name:"Oil Based Cleanser",marke:"Transparent Lab",bereich:"gesicht",art:"reiniger",tags:["reiniger","oel"],zweck:["reinigung"],zeit:"PM",zonen:["Gesicht"],status:"vorhanden",fuell:80},
+  {id:"p03",name:"Glycolic Acid 7% Toning Solution",marke:"The Ordinary",bereich:"gesicht",art:"toner",tags:["aha"],zweck:["exfoliation","kp","unreinheiten"],zeit:"PM",zonen:["Gesicht","Arme","Beine"],status:"vorhanden",fuell:70,notiz:"Fürs Gesicht die stärkere Säure, bei Rötungen sparsam. Sehr gut gegen Keratosis Pilaris an Armen und Beinen."},
+  {id:"p04",name:"Lactic Acid",marke:"The Ordinary",bereich:"gesicht",art:"serum",tags:["aha"],zweck:["exfoliation"],zeit:"PM",zonen:["Gesicht"],status:"vorhanden",fuell:80,noPlan:true,notiz:"Von der automatischen Planung ausgeschlossen. Bleibt manuell auswählbar."},
+  {id:"p05",name:"Hyaluronic Acid",marke:"The Ordinary",bereich:"gesicht",art:"serum",tags:["ha"],zweck:["feuchtigkeit"],zeit:"beides",zonen:["Gesicht"],status:"vorhanden",fuell:80},
+  {id:"p06",name:"A Retinyl Retinoate",marke:"Theramid",bereich:"gesicht",art:"serum",tags:["retinoid"],zweck:["unreinheiten","pigment"],zeit:"PM",zonen:["Gesicht"],status:"vorhanden",fuell:85,notiz:"Dein Haupt-Retinoid."},
+  {id:"p07",name:"Ceramide Treatment",marke:"Theramid",bereich:"gesicht",art:"creme",tags:["ceramide"],zweck:["barriere","feuchtigkeit"],zeit:"PM",zonen:["Gesicht"],status:"vorhanden",fuell:75},
+  {id:"p08",name:"AZID Azelainsäure",marke:"Theramid",bereich:"gesicht",art:"serum",tags:["azelainsaeure"],zweck:["roetungen","unreinheiten"],zeit:"PM",zonen:["Gesicht"],status:"vorhanden",fuell:80,notiz:"Bei Rötungsneigung besonders geeignet, entzündungshemmend und gegen Unreinheiten."},
+  {id:"p09",name:"Pure Glycerin Face Serum",marke:"Transparent Lab",bereich:"gesicht",art:"serum",tags:["ha","feuchtigkeit"],zweck:["feuchtigkeit"],zeit:"beides",zonen:["Gesicht"],status:"vorhanden",fuell:70},
+  {id:"p10",name:"Barrier Restoring Hydrating Cream",marke:"Transparent Lab",bereich:"gesicht",art:"creme",tags:["ceramide","feuchtigkeit"],zweck:["barriere","feuchtigkeit"],zeit:"beides",zonen:["Gesicht"],status:"vorhanden",fuell:60},
+  {id:"p11",name:"Niacinamide Glow Cream",marke:"Transparent Lab",bereich:"gesicht",art:"creme",tags:["niacinamide"],zweck:["roetungen","feuchtigkeit"],zeit:"beides",zonen:["Gesicht"],status:"vorhanden",fuell:80},
+  {id:"p12",name:"Lightweight Sunscreen SPF50+",marke:"Transparent Lab",bereich:"gesicht",art:"spf",tags:["sunscreen"],zweck:["sonnenschutz"],zeit:"AM",zonen:["Gesicht"],status:"vorhanden",fuell:55},
+  {id:"p13",name:"Poreminimizing Serum",marke:"No Cosmetics",bereich:"gesicht",art:"serum",tags:["niacinamide"],zweck:["unreinheiten"],zeit:"beides",zonen:["Gesicht"],status:"vorhanden",fuell:80},
+  {id:"p14",name:"Vitamin C Serum",marke:"No Cosmetics",bereich:"gesicht",art:"serum",tags:["vitc"],zweck:["pigment"],zeit:"AM",zonen:["Gesicht"],status:"vorhanden",fuell:60},
+  {id:"p15",name:"120h mattierende Feuchtigkeitscreme",marke:"No Cosmetics",bereich:"gesicht",art:"creme",tags:["feuchtigkeit","mattierend"],zweck:["feuchtigkeit"],zeit:"AM",zonen:["Gesicht"],status:"vorhanden",fuell:80},
+  {id:"p16",name:"Ultimate Vitamin A Cream",marke:"No Cosmetics",bereich:"gesicht",art:"creme",tags:["retinoid"],zweck:["unreinheiten"],zeit:"PM",zonen:["Gesicht"],status:"vorhanden",fuell:80,notiz:"Zweites Retinoid – nie zusammen mit Theramid A, nur abwechselnd."},
+  {id:"p17",name:"Zitmasc",marke:"Acnemy",bereich:"gesicht",art:"spot",tags:["spot"],zweck:["unreinheiten"],zeit:"PM",zonen:["Gesicht"],status:"vorhanden",fuell:70},
+  {id:"p18",name:"Sanfter Reinigungsschaum",marke:"Balea",bereich:"koerper",art:"koerperreinigung",tags:["reiniger"],zweck:["reinigung"],zeit:"beides",zonen:["Rücken","Brust"],status:"vorhanden",fuell:80},
+  {id:"p19",name:"Pflegecreme 10% Urea Cica Repair",marke:"Mixa",bereich:"koerper",art:"koerperpflege",tags:["urea"],zweck:["kp","feuchtigkeit"],zeit:"beides",zonen:["Arme","Beine"],status:"vorhanden",fuell:50},
+  {id:"p20",name:"Hautbalsam",marke:"Glysolid",bereich:"koerper",art:"koerperpflege",tags:["feuchtigkeit"],zweck:["feuchtigkeit"],zeit:"beides",zonen:["Arme","Beine"],status:"vorhanden",fuell:80},
+  {id:"p21",name:"Zinksalbe",marke:"Apotheke",bereich:"koerper",art:"koerperspot",tags:["zink"],zweck:["bacne","unreinheiten"],zeit:"PM",zonen:["Rücken","Brust"],status:"vorhanden",fuell:80,notiz:"Immer als letzter Schritt, sie deckt ab und blockiert sonst die Aufnahme."},
+  {id:"p22",name:"Zinkspray",marke:"Balea",bereich:"koerper",art:"koerperspot",tags:["zink"],zweck:["bacne"],zeit:"PM",zonen:["Rücken","Brust"],status:"vorhanden",fuell:80},
+  {id:"p23",name:"Gloss Absolu Bain Hydra Glaze",marke:"Kérastase",bereich:"haare",art:"shampoo",tags:["reiniger","feuchtigkeit"],zweck:["glanz","feuchtigkeit"],zeit:"kur",zonen:[],status:"vorhanden",fuell:60,notiz:"Für die Längen, nicht als alleiniges Ansatz-Shampoo bei schnell fettender Kopfhaut."},
+  {id:"p24",name:"Frizz Dismiss Shampoo",marke:"Redken",bereich:"haare",art:"shampoo",tags:["reiniger","antifrizz"],zweck:["frizz"],zeit:"kur",zonen:[],status:"vorhanden",fuell:70},
+  {id:"p25",name:"Frizz Dismiss Conditioner",marke:"Redken",bereich:"haare",art:"conditioner",tags:["antifrizz"],zweck:["frizz"],zeit:"kur",zonen:[],status:"vorhanden",fuell:70},
+  {id:"p26",name:"All Soft Heavy Cream",marke:"Redken",bereich:"haare",art:"haarkur",tags:["feuchtigkeit"],zweck:["feuchtigkeit"],zeit:"kur",zonen:[],status:"vorhanden",fuell:70,notiz:"Nur Längen und Spitzen, nie am Ansatz."},
+  {id:"p27",name:"No.6 Bond Smoother",marke:"Olaplex",bereich:"haare",art:"leavein",tags:["leavein","bondrepair"],zweck:["feuchtigkeit","frizz"],zeit:"kur",zonen:[],status:"vorhanden",fuell:65},
+  {id:"p28",name:"Sprüh-Conditioner Feuchtigkeit & Glanz",marke:"Schauma",bereich:"haare",art:"leavein",tags:["leavein"],zweck:["feuchtigkeit"],zeit:"kur",zonen:[],status:"vorhanden",fuell:40,notiz:"Aufbrauchen, nicht nachkaufen. Ersatz steht auf der Einkaufsliste."},
+  {id:"p29",name:"Genesis Sérum Anti-Chute",marke:"Kérastase",bereich:"haare",art:"kopfhaut",tags:["antichute"],zweck:["haarwachstum"],zeit:"beides",zonen:[],status:"vorhanden",fuell:70,notiz:"Täglich mit vier bis fünf Minuten Kopfhautmassage kombinieren."},
 
-  // Empfohlene Ergänzungen
-  {id:"r1", name:"Transparent Lab Super C Serum", bereich:"gesicht", tags:["vitc"], zeit:"AM", status:"empfohlen", preis:"≈18,50€", notiz:"Ersatz/Nachkauf für No Cosmetics Vitamin C Serum, sobald aufgebraucht – nicht zusätzlich parallel nutzen."},
-  {id:"r2", name:"Kérastase Spécifique Bain Divalent", bereich:"haare", tags:["reiniger"], zeit:"kur", status:"empfohlen", preis:"≈23–28€", notiz:"Shampoo für fettige Wurzeln/trockene Längen – genau dein Kopfhauttyp."},
-  {id:"r3", name:"Kérastase Elixir Ultime L'Huile Originale", bereich:"haare", tags:["leave-in","oel"], zeit:"kur", status:"empfohlen", preis:"≈23–28€", notiz:"Ersatz für Schauma Sprüh-Conditioner."},
-  {id:"r4", name:"No Cosmetics Liquid Refiner", bereich:"gesicht", tags:["exfoliant"], zeit:"PM", status:"empfohlen", notiz:"Sanfter Exfoliant, gut bei KP/Textur; nicht am selben Abend wie Glycol-/Milchsäure."},
-  {id:"r5", name:"Avène Cleanance Comedomed+ Intensiv Anti-Unreinheiten Konzentrat", bereich:"gesicht", tags:["spot-treatment","aha"], zeit:"PM", status:"empfohlen", notiz:"Gezielt für aktive Unreinheiten im Gesicht."},
-  {id:"r6", name:"BPO Body Wash, z.B. Paula's Choice CLEAR 2,5% BPO Body Spray oder La Roche-Posay Effaclar Duo Body", bereich:"koerper", tags:["bpo"], zeit:"beides", status:"empfohlen", preis:"≈15–20€", notiz:"Für Rücken-/Brustakne, 3–5×/Woche kurz einwirken lassen."},
-  {id:"r7", name:"Uriage Kératosane 30", bereich:"koerper", tags:["urea"], zeit:"beides", status:"empfohlen", preis:"≈15–18€", notiz:"Optionales Upgrade zu Mixa Urea – höher konzentriert (30%), gezielt für KP."}
+  {id:"r1",name:"Super C Serum",marke:"Transparent Lab",bereich:"gesicht",art:"serum",tags:["vitc"],zweck:["pigment"],zeit:"AM",zonen:["Gesicht"],status:"empfohlen",fuell:0,preis:"ca. 18,50 €",notiz:"Nachkauf, sobald das No-Cosmetics-Vitamin-C leer ist."},
+  {id:"r2",name:"Spécifique Bain Divalent",marke:"Kérastase",bereich:"haare",art:"shampoo",tags:["reiniger"],zweck:["reinigung"],zeit:"kur",zonen:[],status:"empfohlen",fuell:0,preis:"ca. 23–28 €",notiz:"Ansatz-Shampoo für fettige Wurzeln bei trockenen Längen. Wichtigste Haar-Ergänzung."},
+  {id:"r3",name:"Elixir Ultime L'Huile Originale",marke:"Kérastase",bereich:"haare",art:"leavein",tags:["leavein","oel"],zweck:["glanz","feuchtigkeit"],zeit:"kur",zonen:[],status:"empfohlen",fuell:0,preis:"ca. 23–28 €",notiz:"Ersatz für den Schauma Sprüh-Conditioner."},
+  {id:"r4",name:"Liquid Refiner",marke:"No Cosmetics",bereich:"gesicht",art:"toner",tags:["exfoliant"],zweck:["exfoliation"],zeit:"PM",zonen:["Gesicht"],status:"empfohlen",fuell:0,notiz:"Sanfter Exfoliant, nicht am selben Abend wie Glycol- oder Milchsäure."},
+  {id:"r5",name:"Cleanance Comedomed+ Konzentrat",marke:"Avène",bereich:"gesicht",art:"spot",tags:["spot"],zweck:["unreinheiten"],zeit:"PM",zonen:["Gesicht"],status:"empfohlen",fuell:0,notiz:"Gezielt für aktive Unreinheiten im Gesicht."},
+  {id:"r6",name:"Benzoylperoxid Body Wash 2,5 %",marke:"Paula's Choice oder La Roche-Posay",bereich:"koerper",art:"koerperreinigung",tags:["bpo"],zweck:["bacne"],zeit:"beides",zonen:["Rücken","Brust"],status:"empfohlen",fuell:0,preis:"ca. 15–20 €",notiz:"Wichtigste Lücke in deiner Routine. 60 bis 120 Sekunden einwirken lassen, dann abspülen. Bleicht Textilien."},
+  {id:"r7",name:"Kératosane 30 (30 % Urea)",marke:"Uriage",bereich:"koerper",art:"koerperpflege",tags:["urea"],zweck:["kp"],zeit:"beides",zonen:["Arme","Beine"],status:"empfohlen",fuell:0,preis:"ca. 15–18 €",notiz:"Höher konzentrierte Alternative zur Mixa-Creme, gezielt für Keratosis Pilaris."}
 ];
 
-let customIdCounter = 1;
-
-/* ============ Log-Datenstruktur ============ */
-// log[date] = {faceAM:[ids], facePM:[ids], body:[{id, zones:[]}], hair:[ids], iplZones:[], shaveZones:[]}
-let LOG = {};
-let PLANNED_IPL = []; // [{date, zones:[]}]
-
-/* ============ Wochenplan ============ */
+/* ==================================================================
+   PLAN-BAUSTEINE
+   ================================================================== */
 const DAYS = ["Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag","Sonntag"];
-let WEEKPLAN = {
-  "Montag":  {am:"Reinigung (Numbuzin) → Hyaluronsäure → Niacinamide Glow Cream → Barrier Cream → SPF50", pm:"Retinoid-Abend: Theramid A Retinyl Retinoate (dünn) → Theramid Ceramide Treatment", koerper:"KP-Zonen: Urea-Creme. Bacne-Zonen: BPO-Body-Wash.", haare:"Kopfhautserum + Massage"},
-  "Dienstag":{am:"Reinigung → Hyaluronsäure → Vitamin C Serum → Glycerin Serum → SPF50", pm:"Ruhe-Abend: Oil Cleanser → Poreminimizing Serum → Ceramide/Barrier Cream (keine Säuren)", koerper:"KP-Zonen: Urea-Creme. Bacne-Zonen: milde Reinigung.", haare:"Waschtag: Bain Divalent (Ansatz) + Olaplex No.6 (Längen) + Kopfhautserum"},
-  "Mittwoch":{am:"Reinigung → Hyaluronsäure → Niacinamide Glow Cream → Barrier Cream → SPF50", pm:"Säure-Abend (mild): The Ordinary Lactic Acid → Ceramide Treatment", koerper:"KP-Zonen: Glycolic Acid (2–3×/Woche). Bacne-Zonen: BPO-Body-Wash.", haare:"Kopfhautserum + Massage"},
-  "Donnerstag":{am:"Reinigung → Hyaluronsäure → Vitamin C Serum → Glycerin Serum → SPF50", pm:"Azelainsäure-Abend: Theramid AZID → Barrier Cream", koerper:"KP-Zonen: Urea-Creme. Bacne-Zonen: milde Reinigung, bei Bedarf Zink-Spot.", haare:"Waschtag: Gloss Absolu / Frizz Dismiss (Längen) + Kopfhautserum"},
-  "Freitag": {am:"Reinigung → Hyaluronsäure → Niacinamide Glow Cream → Barrier Cream → SPF50", pm:"Säure-Abend: The Ordinary Glycolic Acid → Ceramide Treatment", koerper:"KP-Zonen: Glycolic Acid. Bacne-Zonen: BPO-Body-Wash.", haare:"Kopfhautserum + Massage"},
-  "Samstag": {am:"Reinigung → Hyaluronsäure → Vitamin C Serum → Glycerin Serum → SPF50", pm:"Ruhe-/Spot-Abend: bei akuten Pickeln Acnemy Zitmasc, sonst Barrier Cream", koerper:"KP-Zonen: Urea-Creme. Bacne-Zonen: milde Reinigung.", haare:"Waschtag nach Bedarf + Kopfhautserum"},
-  "Sonntag": {am:"Reinigung → Hyaluronsäure → Niacinamide Glow Cream → Barrier Cream → SPF50", pm:"Flexibel: Barrier-Abend oder sanftes Retinoid (No Cosmetics Vitamin A Cream) – NICHT zusätzlich zu Theramid A am selben Abend", koerper:"KP-Zonen: Urea-Creme. Bacne-Zonen: milde Reinigung.", haare:"Kopfhautserum + Massage, Kur mit Olaplex No.6"}
+const DAYS_SHORT = ["Mo","Di","Mi","Do","Fr","Sa","So"];
+
+const AM_FOCI = {
+  standard:{label:"Standard – Feuchtigkeit und SPF",tags:["ha","niacinamide","feuchtigkeit","sunscreen"]},
+  vitc:{label:"Vitamin-C-Morgen",tags:["vitc","feuchtigkeit","sunscreen"]},
+  beruhigend:{label:"Beruhigend – Barriere und SPF",tags:["ceramide","feuchtigkeit","sunscreen"]}
+};
+const PM_FOCI = {
+  retinoid:{label:"Retinoid-Abend",active:true,strong:true,tags:["retinoid","ceramide"]},
+  aha_mild:{label:"Säure-Abend, mild dosiert",active:true,strong:false,tags:["aha","ceramide"],prefer:"Lactic"},
+  aha_stark:{label:"Säure-Abend",active:true,strong:true,tags:["aha","ceramide"],prefer:"Glycolic"},
+  azelain:{label:"Azelainsäure-Abend",active:true,strong:false,tags:["azelainsaeure","ceramide"]},
+  barriere:{label:"Barriere-/Ruheabend",active:false,strong:false,tags:["ceramide","ha","feuchtigkeit"]},
+  spot:{label:"Nur Spot-Behandlung",active:false,strong:false,tags:["spot","ceramide"]},
+  frei:{label:"Frei – nichts Aktives",active:false,strong:false,tags:["feuchtigkeit"]}
+};
+const KOERPER_FOCI = {
+  urea:{label:"Urea-Basispflege",zones:KP_ZONES,tags:["urea"],active:false},
+  kp_saeure:{label:"KP-Tag: Säure plus Urea",zones:KP_ZONES,tags:["aha","urea"],active:true},
+  bpo:{label:"Benzoylperoxid Rücken/Brust",zones:BACNE_ZONES,tags:["bpo","urea"],active:true},
+  mild:{label:"Nur milde Reinigung",zones:[],tags:["reiniger","urea"],active:false},
+  schonend:{label:"Schontag – keine Wirkstoffe",zones:[],tags:["feuchtigkeit"],active:false}
+};
+const HAAR_FOCI = {
+  serum:{label:"Nur Kopfhautserum",tags:["antichute"]},
+  wasch_ansatz:{label:"Waschtag: Ansatz-Shampoo",tags:["reiniger","leavein","antichute"],prefer:"Divalent"},
+  wasch_laengen:{label:"Waschtag: Längenpflege",tags:["reiniger","leavein","antichute"],prefer:"Gloss"},
+  kur:{label:"Waschtag mit Kur",tags:["reiniger","feuchtigkeit","leavein","bondrepair","antichute"]},
+  frei:{label:"Kein Haartag",tags:[]}
+};
+const SLOTS = [
+  {key:"faceAM", icon:"☀️", title:"Gesicht morgens", scope:"gesicht", foci:AM_FOCI, fkey:"am"},
+  {key:"facePM", icon:"🌙", title:"Gesicht abends", scope:"gesicht", foci:PM_FOCI, fkey:"pm"},
+  {key:"body",   icon:"🧴", title:"Körper",         scope:"koerper", foci:KOERPER_FOCI, fkey:"koerper"},
+  {key:"hair",   icon:"💇", title:"Haare",          scope:"haare",   foci:HAAR_FOCI, fkey:"haare"}
+];
+const RECOMMENDED_WEEK = {
+  "Montag":    {am:"standard", pm:"retinoid",  koerper:"bpo",       haare:"serum"},
+  "Dienstag":  {am:"vitc",     pm:"barriere",  koerper:"urea",      haare:"wasch_ansatz"},
+  "Mittwoch":  {am:"standard", pm:"aha_stark", koerper:"kp_saeure", haare:"serum"},
+  "Donnerstag":{am:"vitc",     pm:"barriere",  koerper:"bpo",       haare:"wasch_laengen"},
+  "Freitag":   {am:"standard", pm:"retinoid",  koerper:"urea",      haare:"serum"},
+  "Samstag":   {am:"vitc",     pm:"azelain",   koerper:"bpo",       haare:"serum"},
+  "Sonntag":   {am:"standard", pm:"barriere",  koerper:"kp_saeure", haare:"kur"}
 };
 
-/* ============ Speicherung (Browser, mit Fallback) ============ */
-const STORAGE_KEY = "pflegeplan_larissa_v1";
+/* ==================================================================
+   ZUSTAND
+   ================================================================== */
+let PRODUCTS = JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+let LOG = {};
+let PLANNED_IPL = [];
+let WEEKPLAN = JSON.parse(JSON.stringify(RECOMMENDED_WEEK));
+let MANUAL_SHOP = [];
+let customIdCounter = 1;
+let AI = {key:"", model:"claude-sonnet-4-5"};
+let CUR = "";
+
+/* ==================================================================
+   SPEICHERUNG
+   ================================================================== */
+const STORAGE_KEY = "pflegeplan_v3";
 let storageAvailable = false;
-(function testStorage(){
-  try{
-    const t = "__test__";
-    window.localStorage.setItem(t,"1");
-    window.localStorage.removeItem(t);
-    storageAvailable = true;
-  }catch(e){
-    storageAvailable = false;
-  }
-})();
+try{ localStorage.setItem("__t","1"); localStorage.removeItem("__t"); storageAvailable = true; }catch(e){}
 
 function currentState(){
-  return {version:1, products:PRODUCTS, log:LOG, plannedIpl:PLANNED_IPL, weekplan:WEEKPLAN, customIdCounter:customIdCounter};
+  return {version:3, products:PRODUCTS, log:LOG, plannedIpl:PLANNED_IPL, weekplan:WEEKPLAN,
+          manualShop:MANUAL_SHOP, customIdCounter:customIdCounter, ai:{model:AI.model}};
 }
 function persist(){
+  const k = document.getElementById("aiKey"); if(k) AI.key = k.value || AI.key;
+  const m = document.getElementById("aiModel"); if(m && m.value) AI.model = m.value;
   if(!storageAvailable) return;
   try{
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(currentState()));
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(currentState()));
+    if(AI.key) localStorage.setItem(STORAGE_KEY+"_k", AI.key);
     const el = document.getElementById("storageStatus");
-    if(el) el.innerHTML = "✅ Automatisch im Browser gespeichert (zuletzt gerade eben).";
-  }catch(e){
-    storageAvailable = false;
-    showStorageWarning();
-  }
+    if(el) el.innerHTML = "✅ Automatisch im Browser gespeichert.";
+  }catch(e){ storageAvailable = false; }
+}
+function applyState(d){
+  if(Array.isArray(d.products)) PRODUCTS = d.products;
+  if(d.log && typeof d.log==="object") LOG = d.log;
+  if(Array.isArray(d.plannedIpl)) PLANNED_IPL = d.plannedIpl;
+  if(d.weekplan && typeof d.weekplan==="object") WEEKPLAN = d.weekplan;
+  if(Array.isArray(d.manualShop)) MANUAL_SHOP = d.manualShop;
+  if(typeof d.customIdCounter==="number") customIdCounter = d.customIdCounter;
+  if(d.ai && d.ai.model) AI.model = d.ai.model;
+  PRODUCTS.forEach(p=>{
+    if(typeof p.fuell!=="number") p.fuell = p.status==="vorhanden"?80:0;
+    if(typeof p.noPlan!=="boolean"){
+      const def = DEFAULT_PRODUCTS.find(x=>x.id===p.id);
+      p.noPlan = !!(def && def.noPlan);
+    }
+  });
+  Object.keys(LOG).forEach(k=>{
+    const e = LOG[k];
+    if(!e.focus) e.focus = {};
+    if(typeof e.done!=="boolean") e.done = !!e.counted;
+  });
 }
 function loadStored(){
-  if(!storageAvailable) return false;
+  if(!storageAvailable) return;
   try{
-    const raw = window.localStorage.getItem(STORAGE_KEY);
-    if(!raw) return false;
-    const data = JSON.parse(raw);
-    applyState(data);
-    return true;
-  }catch(e){ return false; }
-}
-function applyState(data){
-  if(data.products && Array.isArray(data.products)) PRODUCTS = data.products;
-  if(data.log && typeof data.log === "object") LOG = data.log;
-  if(data.plannedIpl && Array.isArray(data.plannedIpl)) PLANNED_IPL = data.plannedIpl;
-  if(data.weekplan && typeof data.weekplan === "object") WEEKPLAN = data.weekplan;
-  if(typeof data.customIdCounter === "number") customIdCounter = data.customIdCounter;
-}
-function showStorageWarning(){
-  const w = document.getElementById("storageWarn");
-  if(w) w.style.display = "inline";
-  const el = document.getElementById("storageStatus");
-  if(el) el.innerHTML = "⚠️ Dieser Browser/diese Ansicht erlaubt kein automatisches Speichern. Bitte nutze die Sicherungsdatei unten.";
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if(raw) applyState(JSON.parse(raw));
+    const k = localStorage.getItem(STORAGE_KEY+"_k"); if(k) AI.key = k;
+  }catch(e){}
 }
 function clearAllData(){
-  if(!confirm("Wirklich alle Einträge löschen? Das kann nicht rückgängig gemacht werden.")) return;
-  LOG = {}; PLANNED_IPL = [];
-  if(storageAvailable){ try{ window.localStorage.removeItem(STORAGE_KEY); }catch(e){} }
-  renderAll();
+  if(!confirm("Wirklich alle Einträge löschen? Das lässt sich nicht rückgängig machen.")) return;
+  LOG={}; PLANNED_IPL=[]; MANUAL_SHOP=[];
+  PRODUCTS = JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+  WEEKPLAN = JSON.parse(JSON.stringify(RECOMMENDED_WEEK));
+  if(storageAvailable){ try{ localStorage.removeItem(STORAGE_KEY); }catch(e){} }
+  renderAll(); persist();
+}
+function exportData(){
+  const blob = new Blob([JSON.stringify(currentState(),null,2)],{type:"application/json"});
+  const url = URL.createObjectURL(blob); const a = document.createElement("a");
+  a.href=url; a.download="pflegeplan-sicherung.json";
+  document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
+}
+function importData(ev){
+  const f = ev.target.files[0]; if(!f) return;
+  const r = new FileReader();
+  r.onload = e=>{ try{ applyState(JSON.parse(e.target.result)); renderAll(); persist();
+      document.getElementById("importStatus").textContent="✅ Daten geladen.";
+    }catch(err){ document.getElementById("importStatus").textContent="❌ Datei nicht lesbar: "+err.message; } };
+  r.readAsText(f);
 }
 
-/* ============ Tabs ============ */
-document.querySelectorAll("#tabnav button").forEach(btn=>{
-  btn.addEventListener("click", ()=>{
-    document.querySelectorAll("#tabnav button").forEach(b=>b.classList.remove("active"));
-    document.querySelectorAll("section.tab").forEach(s=>s.classList.remove("active"));
-    btn.classList.add("active");
-    document.getElementById("tab-"+btn.dataset.tab).classList.add("active");
-  });
-});
+/* ==================================================================
+   HILFSFUNKTIONEN
+   ================================================================== */
+function fmt(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+function todayStr(){return fmt(new Date());}
+function dayDiff(a,b){return Math.round((new Date(b+"T00:00:00")-new Date(a+"T00:00:00"))/86400000);}
+function addDays(s,n){const d=new Date(s+"T00:00:00");d.setDate(d.getDate()+n);return fmt(d);}
+function weekdayIdx(s){return (new Date(s+"T00:00:00").getDay()+6)%7;}
+function weekdayOf(s){return DAYS[weekdayIdx(s)];}
+function weekStart(s){return addDays(s,-weekdayIdx(s));}
+function weekDates(s){const m=weekStart(s);return [0,1,2,3,4,5,6].map(i=>addDays(m,i));}
+function deDate(s){const d=new Date(s+"T00:00:00");return String(d.getDate()).padStart(2,"0")+"."+String(d.getMonth()+1).padStart(2,"0")+"."+d.getFullYear();}
+function prodById(id){return PRODUCTS.find(p=>p.id===id);}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function pname(p){return (p.marke? p.marke+" ":"")+p.name;}
+function available(p){return p.status==="vorhanden" && p.fuell>0;}
+function activeTagsOf(p){return (p.tags||[]).filter(t=>ACTIVE_TAGS.indexOf(t)>=0);}
 
-/* ============ Helpers ============ */
-function todayStr(){
-  const d = new Date();
-  return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const EMPTY_DAY = {focus:{},faceAM:[],facePM:[],body:[],hair:[],iplZones:[],shaveZones:[],note:"",done:false};
+function day(d){ return LOG[d] || EMPTY_DAY; }
+function ensureDay(d){
+  if(!LOG[d]) LOG[d] = {focus:{},faceAM:[],facePM:[],body:[],hair:[],iplZones:[],shaveZones:[],note:"",done:false};
+  return LOG[d];
 }
-function dayDiff(d1,d2){
-  const a = new Date(d1+"T00:00:00");
-  const b = new Date(d2+"T00:00:00");
-  return Math.round((b-a)/(1000*60*60*24));
+function slotIds(d, slotKey){
+  const e = day(d);
+  if(slotKey==="body") return (e.body||[]).map(b=>b.id);
+  return e[slotKey]||[];
 }
-function prodById(id){ return PRODUCTS.find(p=>p.id===id); }
-function activeTagsOf(prod){ return prod.tags.filter(t=>ACTIVE_TAGS.includes(t)); }
-
-/* ============ Render: Zonen-Checkboxen ============ */
-function renderZoneCheckboxes(container, list, prefix){
-  container.innerHTML = list.map(z=>`<label><input type="checkbox" data-zone="${z}"> ${z}</label>`).join("");
+function scopeIds(d, scope){
+  if(scope==="gesicht") return slotIds(d,"faceAM").concat(slotIds(d,"facePM"));
+  if(scope==="koerper") return slotIds(d,"body");
+  return slotIds(d,"hair");
 }
-renderZoneCheckboxes(document.getElementById("iplZones"), IPL_ZONES, "ipl");
-renderZoneCheckboxes(document.getElementById("shaveZones"), ZONES, "shave");
-renderZoneCheckboxes(document.getElementById("plannedIplZones"), IPL_ZONES, "planipl");
-
-document.getElementById("iplToday").addEventListener("change", e=>{
-  document.getElementById("iplZones").style.display = e.target.checked ? "flex":"none";
-});
-document.getElementById("shaveToday").addEventListener("change", e=>{
-  document.getElementById("shaveZones").style.display = e.target.checked ? "flex":"none";
-});
-document.getElementById("iplZones").style.display="none";
-document.getElementById("shaveZones").style.display="none";
-
-/* ============ Render: Tages-Log Produktlisten ============ */
-function renderDayLists(){
-  const face = PRODUCTS.filter(p=>p.bereich==="gesicht" && p.status==="vorhanden");
-  const body = PRODUCTS.filter(p=>p.bereich==="koerper" && p.status==="vorhanden");
-  const hair = PRODUCTS.filter(p=>p.bereich==="haare" && p.status==="vorhanden");
-
-  document.getElementById("face-am-list").innerHTML = face.map(p=>
-    `<label class="row"><input type="checkbox" class="faceAM" value="${p.id}"> ${p.name} ${p.tags.map(t=>`<span class="tag">${TAG_LABELS[t]||t}</span>`).join("")}</label>`
-  ).join("");
-
-  document.getElementById("face-pm-list").innerHTML = face.map(p=>
-    `<label class="row"><input type="checkbox" class="facePM" value="${p.id}"> ${p.name} ${p.tags.map(t=>`<span class="tag">${TAG_LABELS[t]||t}</span>`).join("")}</label>`
-  ).join("");
-
-  document.getElementById("body-list").innerHTML = body.map(p=>{
-    const isActive = activeTagsOf(p).length>0;
-    return `<label class="row"><input type="checkbox" class="bodyProd" value="${p.id}" onchange="toggleBodyZones('${p.id}', this.checked)"> ${p.name} ${p.tags.map(t=>`<span class="tag">${TAG_LABELS[t]||t}</span>`).join("")} ${isActive?'<span class="tag" style="border-color:var(--warn); color:var(--warn);">Zone angeben</span>':''}</label>
-    ${isActive?`<div class="zonewrap" id="zones-${p.id}" style="display:none;">${ZONES.map(z=>`<label><input type="checkbox" data-zone="${z}"> ${z}</label>`).join("")}</div>`:''}`;
-  }).join("");
-
-  document.getElementById("hair-list").innerHTML = hair.map(p=>
-    `<label class="row"><input type="checkbox" class="hairProd" value="${p.id}"> ${p.name} ${p.tags.map(t=>`<span class="tag">${TAG_LABELS[t]||t}</span>`).join("")}</label>`
-  ).join("");
+function focusOf(d, fkey){
+  const e = day(d);
+  if(e.focus && e.focus[fkey]) return e.focus[fkey];
+  const wd = weekdayOf(d);
+  return (WEEKPLAN[wd]||RECOMMENDED_WEEK[wd])[fkey];
 }
-function toggleBodyZones(id, checked){
-  const el = document.getElementById("zones-"+id);
-  if(el) el.style.display = checked ? "flex":"none";
+function hasExplicitFocus(d, fkey){ const e=day(d); return !!(e.focus && e.focus[fkey]); }
+
+function matches(p, scope, tag){
+  if(p.noPlan) return false;                       /* von der Planung ausgeschlossen */
+  if(!available(p) || (p.tags||[]).indexOf(tag)<0) return false;
+  if(scope==="koerper") return isBodyProduct(p);
+  return p.bereich===scope;
+}
+function pick(scope, tag, prefer){
+  const list = PRODUCTS.filter(p=>matches(p,scope,tag));
+  if(prefer){ const pr=list.find(p=>(p.marke+" "+p.name).toLowerCase().indexOf(prefer.toLowerCase())>=0); if(pr) return pr; }
+  return list[0]||null;
+}
+function bodyZonesOf(p, fallback){
+  const own = (p.zonen||[]).filter(z=>BODY_ZONES.indexOf(z)>=0);
+  return own.length? own : (fallback||[]);
+}
+function candidates(slotKey){
+  if(slotKey==="faceAM") return PRODUCTS.filter(p=>p.status==="vorhanden"&&p.bereich==="gesicht"&&(p.zeit==="AM"||p.zeit==="beides"||p.art==="reiniger"));
+  if(slotKey==="facePM") return PRODUCTS.filter(p=>p.status==="vorhanden"&&p.bereich==="gesicht"&&(p.zeit==="PM"||p.zeit==="beides"||p.art==="reiniger"));
+  if(slotKey==="body")   return PRODUCTS.filter(p=>p.status==="vorhanden"&&isBodyProduct(p));
+  return PRODUCTS.filter(p=>p.status==="vorhanden"&&p.bereich==="haare");
 }
 
-/* ============ Speichern des Tages + Konflikt-Prüfung ============ */
-function getCheckedValues(selector){
-  return Array.from(document.querySelectorAll(selector+":checked")).map(el=>el.value);
-}
-function getCheckedZones(container){
-  return Array.from(container.querySelectorAll("input[data-zone]:checked")).map(el=>el.dataset.zone);
-}
-
-function saveDay(){
-  const date = document.getElementById("logDate").value || todayStr();
-  const faceAM = getCheckedValues(".faceAM");
-  const facePM = getCheckedValues(".facePM");
-  const hair = getCheckedValues(".hairProd");
-
-  const bodyChecks = Array.from(document.querySelectorAll(".bodyProd:checked"));
-  const body = bodyChecks.map(cb=>{
-    const zonesEl = document.getElementById("zones-"+cb.value);
-    const zones = zonesEl ? getCheckedZones(zonesEl) : [];
-    return {id:cb.value, zones};
-  });
-
-  const iplToday = document.getElementById("iplToday").checked;
-  const iplZones = iplToday ? getCheckedZones(document.getElementById("iplZones")) : [];
-  const shaveToday = document.getElementById("shaveToday").checked;
-  const shaveZones = shaveToday ? getCheckedZones(document.getElementById("shaveZones")) : [];
-
-  LOG[date] = {faceAM, facePM, body, hair, iplZones, shaveZones};
-
-  const messages = computeConflicts(date);
-  renderConflicts(messages);
-  renderHistory();
-  renderPlannedIpl();
-  persist();
-  document.getElementById("conflictCard").scrollIntoView({behavior:"smooth", block:"start"});
-}
-
-function computeConflicts(date){
-  const entry = LOG[date];
-  const msgs = [];
-
-  function checkGroup(ids, labelWhen){
-    const prods = ids.map(prodById).filter(Boolean);
-    // Mehrere Retinoide?
-    const retinoidProds = prods.filter(p=>p.tags.includes("retinoid"));
-    if(retinoidProds.length>1){
-      msgs.push({sev:"stop", text:`${labelWhen}: Mehrere Retinoid-Produkte gleichzeitig erkannt (${retinoidProds.map(p=>p.name).join(", ")}). Bitte nur EIN Retinoid-Produkt pro Abend verwenden.`});
-    }
-    // Paarweise Tag-Konflikte
-    const allTags = [...new Set(prods.flatMap(p=>p.tags))].filter(t=>ACTIVE_TAGS.includes(t));
-    for(let i=0;i<allTags.length;i++){
-      for(let j=i+1;j<allTags.length;j++){
-        const r = ruleFor(allTags[i], allTags[j]);
-        if(r) msgs.push({sev:r.sev, text:`${labelWhen}: ${r.text}`});
-      }
-    }
-    // Zink-Reihenfolge
-    if(allTags.includes("zink") && allTags.length>1){
-      msgs.push({sev:"info", text:`${labelWhen}: Zinksalbe/-spray als LETZTEN Schritt auftragen (okklusiv, blockiert sonst die Aufnahme anderer Produkte).`});
-    }
-  }
-
-  checkGroup(entry.faceAM, "Gesicht morgens");
-  checkGroup(entry.facePM, "Gesicht abends");
-
-  // Körper: gruppiere nach Zone
-  const zoneMap = {};
-  entry.body.forEach(b=>{
-    const p = prodById(b.id);
-    if(!p) return;
-    const zones = b.zones.length? b.zones : ["(keine Zone angegeben)"];
-    zones.forEach(z=>{
-      zoneMap[z] = zoneMap[z] || [];
-      zoneMap[z].push(p.id);
-    });
-  });
-  Object.keys(zoneMap).forEach(z=>{
-    checkGroup(zoneMap[z], `Körper – Zone „${z}“`);
-  });
-  if(entry.body.some(b=>b.zones.length===0 && activeTagsOf(prodById(b.id)||{tags:[]}).length>0)){
-    msgs.push({sev:"info", text:"Für mindestens ein Wirkstoff-Körperprodukt wurde keine Zone angegeben – IPL-/Rasur-Abgleich für dieses Produkt nicht möglich."});
-  }
-
-  // IPL heute: keine Wirkstoffe an derselben Zone heute
-  if(entry.iplZones.length){
-    entry.iplZones.forEach(z=>{
-      if((zoneMap[z]||[]).length){
-        msgs.push({sev:"stop", text:`Heute IPL an Zone „${z}“ – an dieser Zone wurden heute außerdem Wirkstoff-Produkte eingetragen. Bitte an IPL-Tagen KEINE Wirkstoffe an der behandelten Zone verwenden.`});
-      }
-    });
-  }
-  // Rasur heute: keine Wirkstoffe an derselben Zone heute
-  if(entry.shaveZones.length){
-    entry.shaveZones.forEach(z=>{
-      if((zoneMap[z]||[]).length){
-        msgs.push({sev:"warn", text:`Heute rasiert an Zone „${z}“ – zusätzlich Wirkstoff-Produkte an dieser Zone eingetragen. Nach der Rasur mind. 24–48h mit Wirkstoffen an dieser Zone warten.`});
-      }
-    });
-  }
-
-  // Abgleich mit anderen Tagen: IPL/Rasur in der Nähe (±7 Tage / ±2 Tage)
-  Object.keys(zoneMap).forEach(zone=>{
-    if(zone==="(keine Zone angegeben)") return;
-    // vergangene/zukünftige geloggte IPL-Tage
-    Object.keys(LOG).forEach(d2=>{
-      if(d2===date) return;
-      const e2 = LOG[d2];
-      if(e2.iplZones && e2.iplZones.includes(zone)){
-        const diff = Math.abs(dayDiff(date,d2));
-        if(diff<=7){
-          msgs.push({sev:"warn", text:`Zone „${zone}“: IPL-Termin am ${d2} liegt nur ${diff} Tag(e) entfernt – in diesem Zeitraum keine Wirkstoffe (Säuren/Retinoid/Vitamin C) an dieser Zone verwenden.`});
-        }
-      }
-      if(e2.shaveZones && e2.shaveZones.includes(zone)){
-        const diff = Math.abs(dayDiff(date,d2));
-        if(diff<=2 && diff>0){
-          msgs.push({sev:"info", text:`Zone „${zone}“: Rasur am ${d2} liegt ${diff} Tag(e) zurück/entfernt – mind. 48h Abstand zu Wirkstoffen empfohlen.`});
-        }
-      }
-    });
-    // geplante zukünftige IPL-Termine
-    PLANNED_IPL.forEach(pi=>{
-      if(pi.zones.includes(zone)){
-        const diff = Math.abs(dayDiff(date, pi.date));
-        if(diff<=7){
-          msgs.push({sev:"warn", text:`Zone „${zone}“: geplanter IPL-Termin am ${pi.date} liegt nur ${diff} Tag(e) entfernt – keine Wirkstoffe an dieser Zone in diesem Zeitraum.`});
-        }
-      }
-    });
-  });
-
-  if(msgs.length===0){
-    msgs.push({sev:"ok", text:"Keine Konflikte erkannt für diesen Tag. ✅"});
-  }
-  return msgs;
-}
-
-function renderConflicts(msgs){
-  const card = document.getElementById("conflictCard");
-  const out = document.getElementById("conflictOutput");
-  card.style.display = "block";
-  out.innerHTML = msgs.map(m=>`<div class="msg ${m.sev}">${m.text}</div>`).join("");
-}
-
-/* ============ Geplante IPL-Termine ============ */
-function addPlannedIpl(){
-  const date = document.getElementById("plannedIplDate").value;
-  const zones = getCheckedZones(document.getElementById("plannedIplZones"));
-  if(!date || zones.length===0){ alert("Bitte Datum und mindestens eine Zone wählen."); return; }
-  PLANNED_IPL.push({date, zones});
-  document.getElementById("plannedIplDate").value = "";
-  Array.from(document.querySelectorAll("#plannedIplZones input:checked")).forEach(el=>el.checked=false);
-  renderPlannedIpl();
-  persist();
-}
-function removePlannedIpl(idx){
-  PLANNED_IPL.splice(idx,1);
-  renderPlannedIpl();
-  persist();
-}
-function renderPlannedIpl(){
-  const list = document.getElementById("plannedIplList");
-  if(PLANNED_IPL.length===0){ list.innerHTML = "<small class='note'>Noch keine Termine eingetragen.</small>"; return; }
-  list.innerHTML = PLANNED_IPL
-    .map((pi,idx)=>({pi,idx}))
-    .sort((x,y)=> x.pi.date.localeCompare(y.pi.date))
-    .map(({pi,idx})=>`<div class="histrow"><b>${pi.date}</b> – ${pi.zones.join(", ")} <button class="tiny" onclick="removePlannedIpl(${idx})">entfernen</button></div>`)
-    .join("");
-}
-
-/* ============ Verlauf ============ */
-function renderHistory(){
-  const dates = Object.keys(LOG).sort().reverse().slice(0,14);
-  const box = document.getElementById("historyList");
-  if(dates.length===0){ box.innerHTML = "<small class='note'>Noch keine Einträge.</small>"; return; }
-  box.innerHTML = dates.map(d=>{
+/* ==================================================================
+   ZONEN-SPERREN (IPL / RASUR)
+   ================================================================== */
+function zoneBlockedBy(date, zone){
+  const out = [];
+  Object.keys(LOG).forEach(d=>{
     const e = LOG[d];
-    const names = ids => ids.map(id=>{const p=prodById(id); return p?p.name:id;}).join(", ") || "–";
-    const bodyStr = e.body.map(b=>{const p=prodById(b.id); return (p?p.name:b.id)+(b.zones.length?` [${b.zones.join(", ")}]`:"");}).join(", ") || "–";
-    const extras = [];
-    if(e.iplZones && e.iplZones.length) extras.push("IPL: "+e.iplZones.join(", "));
-    if(e.shaveZones && e.shaveZones.length) extras.push("Rasur: "+e.shaveZones.join(", "));
-    return `<div class="histrow"><b>${d}</b><br>Gesicht AM: ${names(e.faceAM)}<br>Gesicht PM: ${names(e.facePM)}<br>Körper: ${bodyStr}<br>Haare: ${names(e.hair)}${extras.length?"<br>"+extras.join(" · "):""}</div>`;
+    if((e.iplZones||[]).indexOf(zone)>=0){
+      const diff = Math.abs(dayDiff(date,d));
+      if(diff<=7) out.push({kind:"ipl", text:"IPL an „"+zone+"“ am "+deDate(d)+", nur "+diff+" Tag(e) Abstand. Sieben Tage Pause für Säuren, Retinoid und Vitamin C."});
+    }
+    if((e.shaveZones||[]).indexOf(zone)>=0){
+      const diff = Math.abs(dayDiff(date,d));
+      if(diff<=2) out.push({kind:"rasur", text:"Rasur an „"+zone+"“ am "+deDate(d)+". Mindestens 48 Stunden Pause für Wirkstoffe."});
+    }
+  });
+  PLANNED_IPL.forEach(pi=>{
+    if((pi.zones||[]).indexOf(zone)>=0){
+      const diff = Math.abs(dayDiff(date, pi.date));
+      if(diff<=7) out.push({kind:"ipl", text:"Geplanter IPL-Termin an „"+zone+"“ am "+deDate(pi.date)+", nur "+diff+" Tag(e) Abstand."});
+    }
+  });
+  return out;
+}
+
+/* ==================================================================
+   VERFÜGBARKEITSPRÜFUNG – warum ein Produkt gesperrt ist
+   ================================================================== */
+function dayUsesLimit(d, L){
+  return scopeIds(d, L.scope).some(id=>{
+    const p = prodById(id); return p && (p.tags||[]).some(t=>L.tags.indexOf(t)>=0);
+  });
+}
+function limitUsageDays(L, weekOf){
+  return weekDates(weekOf).filter(d=>dayUsesLimit(d,L));
+}
+function limitByKey(k){ return LIMITS.find(L=>L.key===k); }
+
+/* Gibt null zurück, wenn erlaubt, sonst {sev, text} */
+function blockReason(date, slotKey, p){
+  if(p.fuell<=0) return {sev:"stop", text:"Leer – steht auf der Einkaufsliste."};
+  const slot = SLOTS.find(s=>s.key===slotKey);
+  const scope = slot.scope;
+  const selected = slotIds(date, slotKey).filter(id=>id!==p.id).map(prodById).filter(Boolean);
+  const isSelected = slotIds(date, slotKey).indexOf(p.id)>=0;
+
+  /* 1. Gleicher Tag, gleicher Slot */
+  if((p.tags||[]).indexOf("retinoid")>=0){
+    const other = selected.find(q=>(q.tags||[]).indexOf("retinoid")>=0);
+    if(other) return {sev:"stop", text:"Heute ist schon "+pname(other)+" geplant. Nie zwei Retinoide am selben Abend."};
+  }
+  for(const q of selected){
+    for(const t1 of (p.tags||[])) for(const t2 of (q.tags||[])){
+      const r = ruleFor(t1,t2);
+      if(r && r.sev==="stop"){
+        if(scope==="koerper"){
+          const za = bodyZonesOf(p,[]), zb = bodyZonesOf(q,[]);
+          if(!za.some(z=>zb.indexOf(z)>=0)) continue;
+        }
+        return {sev:"stop", text:r.text+" Heute ist bereits "+pname(q)+" geplant."};
+      }
+    }
+  }
+
+  /* 2. Zonen-Sperren durch IPL oder Rasur */
+  if(scope==="koerper" && activeTagsOf(p).length){
+    for(const z of bodyZonesOf(p, [])){
+      const rs = zoneBlockedBy(date, z);
+      if(rs.length) return {sev: rs[0].kind==="ipl"?"stop":"warn", text: rs[0].text};
+    }
+  }
+
+  /* 3. Wochenmengen und Mindestabstände */
+  for(const L of limitsForProduct(p, scope)){
+    const alreadyToday = dayUsesLimit(date, L);
+    if(!alreadyToday || isSelected){
+      const usedDays = limitUsageDays(L, date).filter(d=>d!==date);
+      if(!isSelected && !alreadyToday && usedDays.length >= L.maxWeek){
+        return {sev:"stop", text:"Wochenmenge erreicht: "+L.label+" höchstens "+L.maxWeek+"× pro Woche. Diese Woche schon an "+usedDays.map(deDate).join(", ")+"."};
+      }
+      if(L.minDiff>1 && !alreadyToday){
+        const near = usedDays.find(d=>Math.abs(dayDiff(date,d))<L.minDiff);
+        if(near) return {sev:"stop", text:L.label+" braucht mindestens "+L.minDiff+" Tage Abstand. Schon geplant am "+deDate(near)+"."};
+      }
+    }
+    for(const C of CROSS_LIMITS){
+      let partnerKey = null;
+      if(C.a===L.key) partnerKey = C.b; else if(C.b===L.key) partnerKey = C.a;
+      if(!partnerKey) continue;
+      const P = limitByKey(partnerKey); if(!P) continue;
+      if(alreadyToday && !isSelected) continue;
+      const near = weekDates(date).concat([addDays(weekStart(date),-1), addDays(weekStart(date),7)])
+        .filter(d=>d!==date && dayUsesLimit(d,P))
+        .find(d=>Math.abs(dayDiff(date,d))<C.minDiff);
+      if(near) return {sev:"stop", text:C.text+" Am "+deDate(near)+" ist "+P.label+" geplant."};
+    }
+  }
+  return null;
+}
+
+/* ==================================================================
+   EMPFEHLUNG
+   ================================================================== */
+function activeEveningInfo(d){
+  const tags = slotIds(d,"facePM").map(prodById).filter(Boolean).flatMap(p=>p.tags||[]).filter(t=>ACTIVE_TAGS.indexOf(t)>=0);
+  return {any:tags.length>0, strong:tags.some(t=>STRONG_TAGS.indexOf(t)>=0), tags:[...new Set(tags)]};
+}
+function recommendFor(date){
+  const notes = [];
+  let amKey = focusOf(date,"am"), pmKey = focusOf(date,"pm"),
+      koKey = focusOf(date,"koerper"), haKey = focusOf(date,"haare");
+
+  /* Azelainsäure ist entzündungshemmend und gut verträglich – sie bleibt auch
+     nach einem starken Abend stehen, statt auf Barrierepflege herabgestuft zu werden. */
+  if(!hasExplicitFocus(date,"pm") && PM_FOCI[pmKey] && PM_FOCI[pmKey].active && pmKey!=="azelain"){
+    const y1 = activeEveningInfo(addDays(date,-1));
+    const y2 = activeEveningInfo(addDays(date,-2));
+    const y3 = activeEveningInfo(addDays(date,-3));
+    if(y1.strong){
+      pmKey="barriere";
+      notes.push({sev:"info",text:"Gestern war ein starker Wirkstoff-Abend ("+y1.tags.map(t=>TAG_LABELS[t]||t).join(", ")+"). Heute deshalb Barrierepflege."});
+    } else if(y1.any && PM_FOCI[pmKey].strong){
+      pmKey="barriere";
+      notes.push({sev:"info",text:"Gestern wurde bereits ein Wirkstoff genutzt, heute deshalb kein starker Wirkstoff."});
+    }
+    if([y1,y2,y3].filter(x=>x.any).length>=3 && PM_FOCI[pmKey].active){
+      pmKey="barriere";
+      notes.push({sev:"warn",text:"Drei aktive Abende in Folge. Heute ist eine Pause dran, sonst leidet die Barriere."});
+    }
+  }
+
+  const koF0 = KOERPER_FOCI[koKey]||KOERPER_FOCI.urea;
+  if(koF0.active && !hasExplicitFocus(date,"koerper")){
+    let blocked = false;
+    (koF0.zones||[]).forEach(z=>{
+      const rs = zoneBlockedBy(date,z);
+      if(rs.length){ blocked=true; rs.slice(0,1).forEach(r=>notes.push({sev:"stop",text:r.text})); }
+    });
+    if(blocked){ koKey="schonend"; notes.push({sev:"warn",text:"Der Körperteil wird deshalb auf einen Schontag ohne Wirkstoffe umgestellt. Feuchtigkeitspflege bleibt sinnvoll."}); }
+  }
+  if((day(date).iplZones||[]).length){
+    notes.push({sev:"info",text:"IPL-Tag. Danach 24 bis 48 Stunden kein heißes Baden, keine parfümierten Cremes, bei Sonne SPF 50."});
+  }
+
+  /* Retinoid abwechseln */
+  let retHint = null;
+  if(pmKey==="retinoid"){
+    const rets = PRODUCTS.filter(p=>matches(p,"gesicht","retinoid"));
+    if(rets.length>1){
+      let lastId=null,lastD=null;
+      for(let i=1;i<=21;i++){
+        const d = addDays(date,-i);
+        const hit = slotIds(d,"facePM").find(id=>{const q=prodById(id);return q&&(q.tags||[]).indexOf("retinoid")>=0;});
+        if(hit){ lastId=hit; lastD=d; break; }
+      }
+      if(lastId){
+        const other = rets.find(p=>p.id!==lastId);
+        if(other){ retHint = other;
+          notes.push({sev:"info",text:"Zuletzt war am "+deDate(lastD)+" "+pname(prodById(lastId))+" dran. Heute deshalb "+pname(other)+"."}); }
+      }
+    }
+  }
+
+  function collect(scope, foc, extra){
+    const steps = (extra||[]).slice();
+    (foc.tags||[]).forEach(t=>steps.push({tag:t, prefer:foc.prefer,
+      force:(t==="retinoid"&&retHint)?retHint:null}));
+    const out=[], seen=new Set();
+    steps.forEach(s=>{
+      const q = (s.force && available(s.force)) ? s.force : pick(scope, s.tag, s.prefer);
+      if(q && !seen.has(q.id)){ out.push(q); seen.add(q.id); }
+    });
+    return out;
+  }
+  const amF=AM_FOCI[amKey]||AM_FOCI.standard, pmF=PM_FOCI[pmKey]||PM_FOCI.barriere,
+        koF=KOERPER_FOCI[koKey]||KOERPER_FOCI.urea, haF=HAAR_FOCI[haKey]||HAAR_FOCI.serum;
+  const pmFirst = pick("gesicht","oel") ? [{tag:"oel"},{tag:"reiniger"}] : [{tag:"reiniger"}];
+
+  const res = {
+    date,
+    faceAM:{key:amKey,label:amF.label,prods:collect("gesicht",amF,[{tag:"reiniger"}])},
+    facePM:{key:pmKey,label:pmF.label,prods:collect("gesicht",pmF,pmFirst)},
+    body:{key:koKey,label:koF.label,zones:koF.zones||[],prods:collect("koerper",koF)},
+    hair:{key:haKey,label:haF.label,prods:collect("haare",haF)},
+    notes
+  };
+  /* gesperrte Produkte aus der Empfehlung entfernen */
+  SLOTS.forEach(s=>{
+    const kept=[], dropped=[];
+    res[s.key].prods.forEach(p=>{
+      const b = blockReason(date, s.key, p);
+      if(b && b.sev==="stop"){ dropped.push({p,b}); } else kept.push(p);
+    });
+    res[s.key].prods = kept;
+    dropped.forEach(({p,b})=>notes.push({sev:"warn",text:pname(p)+" wäre heute nicht möglich: "+b.text}));
+  });
+  if(koF.tags.indexOf("bpo")>=0 && !pick("koerper","bpo")){
+    notes.push({sev:"warn",text:"Für Rücken und Brust fehlt ein Benzoylperoxid-Produkt. Bis dahin milde Reinigung und Zink auf einzelne Stellen."});
+  }
+  return res;
+}
+
+/* ==================================================================
+   RENDERING – PLAN
+   ================================================================== */
+function markColors(d){
+  const out=[];
+  const pm = slotIds(d,"facePM").map(prodById).filter(Boolean).flatMap(p=>p.tags||[]);
+  const bo = slotIds(d,"body").map(prodById).filter(Boolean).flatMap(p=>p.tags||[]);
+  if(pm.indexOf("retinoid")>=0) out.push(["#8e5aa8","Retinoid"]);
+  if(pm.indexOf("aha")>=0||pm.indexOf("bha")>=0) out.push(["#c98a2b","Säure Gesicht"]);
+  if(pm.indexOf("azelainsaeure")>=0) out.push(["#3f7d5c","Azelainsäure"]);
+  if(bo.indexOf("bpo")>=0) out.push(["#2f6f8f","Benzoylperoxid"]);
+  if(bo.indexOf("aha")>=0) out.push(["#c0392b","Säure Körper"]);
+  if(slotIds(d,"hair").length) out.push(["#a9556f","Haare"]);
+  return out;
+}
+function renderWeekBar(){
+  const ds = weekDates(CUR);
+  document.getElementById("weekLabel").textContent = deDate(ds[0])+" – "+deDate(ds[6]);
+  const today = todayStr();
+  document.getElementById("weekBar").innerHTML = ds.map((d,i)=>{
+    const e = LOG[d];
+    const marks = markColors(d).map(c=>'<span class="chip" style="background:'+c[0]+'" title="'+c[1]+'"></span>').join("");
+    const cls = "wday"+(d===CUR?" sel":"")+(d===today?" today":"");
+    const dn = new Date(d+"T00:00:00").getDate();
+    return '<div class="'+cls+'" onclick="selectDay(\''+d+'\')">'+
+           '<div class="dw">'+DAYS_SHORT[i]+'</div><div class="dn">'+dn+'</div>'+
+           '<div class="marks">'+(marks||"&nbsp;")+'</div>'+
+           '<div style="font-size:10px;">'+(e&&e.done?"✓":"&nbsp;")+'</div></div>';
   }).join("");
 }
+function selectDay(d){ CUR = d; renderPlanTab(); }
+function shiftWeek(n){ CUR = addDays(CUR, n*7); renderPlanTab(); }
+function goToday(){ CUR = todayStr(); renderPlanTab(); }
 
-/* ============ Produkte-Tab ============ */
-function renderProductList(){
-  const filter = (document.getElementById("filterProd").value||"").toLowerCase();
-  const bereichFilter = document.getElementById("filterBereich").value;
-  const list = PRODUCTS.filter(p=>{
-    if(bereichFilter && p.bereich!==bereichFilter) return false;
-    if(filter && !p.name.toLowerCase().includes(filter)) return false;
-    return true;
+function renderReco(){
+  const r = recommendFor(CUR);
+  window.__reco = r;
+  let html = "";
+  SLOTS.forEach(s=>{
+    const b = r[s.key];
+    const items = b.prods.length ? b.prods.map(p=>{
+      const z = s.key==="body" ? bodyZonesOf(p, b.zones) : [];
+      return "<div>• "+esc(pname(p))+(z.length?' <span class="tag">'+esc(z.join(", "))+'</span>':"")+"</div>";
+    }).join("") : "<div style='color:var(--muted)'>Kein passendes Produkt verfügbar</div>";
+    html += '<div class="slotbox"><div class="sh">'+s.icon+" "+s.title+'</div><b>'+esc(b.label)+'</b>'+items+'</div>';
   });
-  document.getElementById("productList").innerHTML = list.map(p=>`
-    <div class="prodline">
-      <div>
-        <b>${p.name}</b> ${p.status==="empfohlen"?'<span class="badge neu">empfohlen</span>':''}
-        ${p.tags.map(t=>`<span class="tag">${TAG_LABELS[t]||t}</span>`).join("")}
-        ${p.notiz?`<br><small class="note">${p.notiz}</small>`:""}
-      </div>
-      <div>
-        ${p.status==="empfohlen"?`<button class="tiny" onclick="markOwned('${p.id}')">Jetzt vorhanden</button>`:`<button class="tiny" onclick="removeProduct('${p.id}')">Entfernen</button>`}
-      </div>
-    </div>
-  `).join("");
-}
-function markOwned(id){
-  const p = prodById(id);
-  if(p) p.status = "vorhanden";
-  renderProductList(); renderDayLists(); persist();
-}
-function removeProduct(id){
-  PRODUCTS = PRODUCTS.filter(p=>p.id!==id);
-  renderProductList(); renderDayLists(); persist();
-}
-document.getElementById("filterProd").addEventListener("input", renderProductList);
-document.getElementById("filterBereich").addEventListener("change", renderProductList);
-
-function renderNewProdTags(){
-  document.getElementById("newProdTags").innerHTML = Object.keys(TAG_LABELS).map(t=>
-    `<label><input type="checkbox" value="${t}"> ${TAG_LABELS[t]}</label>`
-  ).join("");
-}
-renderNewProdTags();
-
-function addCustomProduct(){
-  const name = document.getElementById("newProdName").value.trim();
-  if(!name){ alert("Bitte einen Namen eingeben."); return; }
-  const bereich = document.getElementById("newProdBereich").value;
-  const zeit = document.getElementById("newProdZeit").value;
-  const tags = Array.from(document.querySelectorAll("#newProdTags input:checked")).map(el=>el.value);
-  const id = "c"+(customIdCounter++);
-  PRODUCTS.push({id, name, bereich, tags, zeit, status:"vorhanden"});
-  document.getElementById("newProdName").value = "";
-  Array.from(document.querySelectorAll("#newProdTags input:checked")).forEach(el=>el.checked=false);
-  renderProductList(); renderDayLists(); persist();
+  html += '<div class="slotbox"><div class="sh">💊 Täglich</div>Fermentiertes Lebensmittel · Omega-3 und ggf. Probiotikum · vier bis fünf Minuten Kopfhautmassage</div>';
+  html += r.notes.length ? r.notes.map(n=>'<div class="msg '+n.sev+'">'+n.text+'</div>').join("")
+                         : '<div class="msg ok">Keine Einschränkungen für diesen Tag.</div>';
+  document.getElementById("recoBox").innerHTML = html;
 }
 
-/* ============ Wochenplan-Tab ============ */
-function renderWeekTable(){
-  let html = "<tr><th>Tag</th><th>Morgens</th><th>Abends</th><th>Körper</th><th>Haare</th></tr>";
-  DAYS.forEach(day=>{
-    const w = WEEKPLAN[day];
-    html += `<tr>
-      <td><b>${day}</b></td>
-      <td><textarea onchange="WEEKPLAN['${day}'].am=this.value; persist();">${w.am}</textarea></td>
-      <td><textarea onchange="WEEKPLAN['${day}'].pm=this.value; persist();">${w.pm}</textarea></td>
-      <td><textarea onchange="WEEKPLAN['${day}'].koerper=this.value; persist();">${w.koerper}</textarea></td>
-      <td><textarea onchange="WEEKPLAN['${day}'].haare=this.value; persist();">${w.haare}</textarea></td>
-    </tr>`;
-  });
-  document.getElementById("weekTable").innerHTML = html;
+const OPEN_ACCS = new Set(), CLOSED_ACCS = new Set();
+function rememberAcc(el){
+  if(el.open){ OPEN_ACCS.add(el.id); CLOSED_ACCS.delete(el.id); }
+  else { CLOSED_ACCS.add(el.id); OPEN_ACCS.delete(el.id); }
 }
+function renderSlots(){
+  const e = day(CUR);
+  let html = "";
+  SLOTS.forEach(s=>{
+    /* Fokus-Dropdown */
+    const recKey = (RECOMMENDED_WEEK[weekdayOf(CUR)])[s.fkey];
+    const cur = focusOf(CUR, s.fkey);
+    const keys = [recKey].concat(Object.keys(s.foci).filter(k=>k!==recKey));
+    const opts = keys.map(k=>'<option value="'+k+'"'+(k===cur?" selected":"")+'>'+
+      (k===recKey?"⭐ ":"")+s.foci[k].label+'</option>').join("");
 
-/* ============ Empfehlungen-Tab ============ */
-function renderAssessTable(){
-  const rows = [
-    ["Kérastase Gloss Absolu Bain Hydra Glaze","behalten","Gutes, mildes Feuchtigkeits-Shampoo für die Längen; nicht als alleiniges Ansatz-Shampoo bei schnell fettender Kopfhaut."],
-    ["Redken Frizz Dismiss (Shampoo &amp; Conditioner)","behalten","Gut für Frizz-/Feuchtigkeitstage an den Längen; nicht direkt am Ansatz."],
-    ["Redken All Soft Heavy Cream","behalten","Reichhaltig – nur auf Längen/Spitzen, nicht am Ansatz."],
-    ["Schauma Sprüh-Conditioner","ersetzen","Unterhalb deines Preisniveaus; aufbrauchen, dann durch Kérastase Elixir Ultime ersetzen."],
-    ["Olaplex No.6","behalten","Guter Leave-in/Bond-Smoother, kein Konflikt mit anderen Produkten."],
-    ["Kérastase Genesis Sérum","behalten","Aminexil-Wirkstoff, unterstützend; realistische Erwartungen (Evidenz v.a. herstellereigen)."],
-    ["Numbuzin No.1 Calming Cleanser","behalten","Sanfter Reiniger, passt zur Rötungsneigung."],
-    ["Acnemy Zitmasc","behalten","Gutes Spot-Treatment bei akuten Pickeln."],
-    ["The Ordinary Glycolic Acid","behalten","Wirksam bei KP &amp; Textur; Anwendungszeiten von Retinoid/IPL/Rasur beachten."],
-    ["The Ordinary Hyaluronic Acid","behalten","Unbedenklich, täglich kombinierbar mit allem."],
-    ["The Ordinary Lactic Acid","behalten","Mildere Säure-Alternative für empfindlichere Tage."],
-    ["Theramid A Retinyl Retinoate","behalten","Dein Haupt-Retinoid – nur an Retinoid-Abenden, nicht zusammen mit No Cosmetics Vitamin A Cream."],
-    ["Theramid Ceramide Treatment","behalten","Sehr gut zur Barriere-Unterstützung nach aktiven Abenden."],
-    ["Theramid AZID","behalten","Azelainsäure ist besonders geeignet bei Rötungsneigung + Unreinheiten."],
-    ["Transparent Lab Sunscreen SPF50+","behalten","Pflicht, v.a. wegen Retinoid/Säuren-Nutzung."],
-    ["Transparent Lab Pure Glycerin Face Serum","behalten","Gute Feuchtigkeitsbasis."],
-    ["Transparent Lab Oil Based Cleanser","behalten","Guter erster Reinigungsschritt abends (Doppelreinigung)."],
-    ["Transparent Lab Barrier Restoring Hydrating Cream","behalten","Zentrale Creme für Barriere-/Ruhe-Abende."],
-    ["Transparent Lab Niacinamide Glow Cream","behalten","Gut für morgens/beruhigende Abende, kein Konflikt mit Vitamin C."],
-    ["No Cosmetics Poreminimizing Serum","behalten","Für Ruhe-Abende ohne aktive Säuren."],
-    ["No Cosmetics Vitamin C Serum","behalten (vorerst)","Bei Neukauf durch Transparent Lab Super C Serum ersetzen, nicht doppelt führen."],
-    ["No Cosmetics 120h mattierende Feuchtigkeitscreme","behalten","Gut für ölige Areale morgens."],
-    ["No Cosmetics Ultimate Vitamin A Cream","Achtung: Duplikat","Zweites Retinoid-Produkt – abwechselnd mit Theramid A nutzen, NIE am selben Abend."],
-    ["Balea sanfter Reinigungsschaum","behalten","Guter milder Körper-/Gesichtsreiniger als Backup."],
-    ["Mixa 10% Urea Cica Repair","behalten","Solide KP-Basispflege; optionales Upgrade: Uriage Kératosane 30 (höher konzentriert)."],
-    ["Glysolid Hautbalsam","behalten","Für sehr trockene Stellen (Ellenbogen, Fersen)."],
-    ["Zinksalbe / Balea Zinkspray","behalten","Gut als Spot-Treatment bei Bacne – immer als letzter Schritt auftragen."]
-  ];
-  document.getElementById("assessTable").innerHTML = "<tr><th>Produkt</th><th>Einschätzung</th><th>Begründung</th></tr>" +
-    rows.map(r=>{
-      const cls = r[1].includes("Achtung")?"achtung":(r[1]==="ersetzen"?"ersetzen":"behalten");
-      return `<tr><td>${r[0]}</td><td><span class="badge ${cls}">${r[1]}</span></td><td>${r[2]}</td></tr>`;
+    /* Produkte gruppiert nach Art */
+    const sel = slotIds(CUR, s.key);
+    const groups = {};
+    candidates(s.key).forEach(p=>{ (groups[p.art]=groups[p.art]||[]).push(p); });
+    const gkeys = Object.keys(groups).sort((a,b)=>(ART_LABELS[a]||a).localeCompare(ART_LABELS[b]||b,"de"));
+    const accs = gkeys.map(g=>{
+      let nsel = 0;
+      const rows = groups[g].map(p=>{
+        const isSel = sel.indexOf(p.id)>=0;
+        if(isSel) nsel++;
+        const block = blockReason(CUR, s.key, p);
+        const hard = block && block.sev==="stop";
+        const disabled = hard && !isSel;
+        const cls = "pitem"+(disabled?" blocked":"")+((isSel&&hard)?" conflict":"");
+        const tags = (p.tags||[]).map(t=>'<span class="tag">'+(TAG_LABELS[t]||t)+'</span>').join("");
+        let zoneHtml = "";
+        if(s.key==="body" && activeTagsOf(p).length){
+          const cz = (e.body||[]).find(b=>b.id===p.id);
+          const zs = cz? cz.zones : bodyZonesOf(p,[]);
+          zoneHtml = '<div class="zonewrap" id="z-'+p.id+'" style="display:'+(isSel?"flex":"none")+'">'+
+            BODY_ZONES.map(z=>'<label><input type="checkbox" data-zone="'+esc(z)+'"'+(zs.indexOf(z)>=0?" checked":"")+
+              ' onchange="setZone(\''+p.id+'\',\''+esc(z)+'\',this.checked)"> '+esc(z)+'</label>').join("")+'</div>';
+        }
+        return '<div class="'+cls+'"><input type="checkbox"'+(isSel?" checked":"")+(disabled?" disabled":"")+
+          ' onchange="toggleProduct(\''+s.key+'\',\''+p.id+'\',this.checked)">'+
+          '<div style="flex:1"><span class="pname">'+esc(pname(p))+'</span> '+tags+
+          (p.noPlan?' <span class="tag" style="border-color:var(--warn);color:var(--warn)">nur manuell</span>':'')+
+          (p.fuell<=20?' <span class="tag" style="border-color:var(--stop);color:var(--stop)">'+(p.fuell<=0?"leer":"fast leer")+'</span>':'')+
+          (block?'<div class="why">'+esc(block.text)+'</div>':'')+
+          '</div></div>'+zoneHtml;
+      }).join("");
+      const accId = "acc-"+s.key+"-"+g;
+      const isOpen = OPEN_ACCS.has(accId) || (nsel>0 && !CLOSED_ACCS.has(accId));
+      return '<details class="acc" id="'+accId+'"'+(isOpen?" open":"")+' ontoggle="rememberAcc(this)"><summary>'+(ART_LABELS[g]||g)+
+             '<span class="cnt" style="'+(nsel?"":"display:none")+'">'+nsel+'</span></summary>'+
+             '<div class="accbody">'+rows+'</div></details>';
     }).join("");
 
-  const newRows = [
-    ["Transparent Lab Super C Serum","≈18,50€","Perfekter Nachkauf/Ersatz für dein aktuelles Vitamin C Serum."],
-    ["Kérastase Spécifique Bain Divalent","≈23–28€","Ansatz-Shampoo für fettige Wurzeln + trockene Längen – genau dein Kopfhauttyp."],
-    ["Kérastase Elixir Ultime L'Huile Originale","≈23–28€","Hochwertiger Ersatz für Schauma Sprüh-Conditioner."],
-    ["No Cosmetics Liquid Refiner","–","Sanfter Exfoliant, ergänzt KP-/Textur-Pflege."],
-    ["Avène Cleanance Comedomed+ Intensiv Anti-Unreinheiten Konzentrat","–","Gezielte Spot-Behandlung für aktive Gesichtsunreinheiten."],
-    ["BPO Body Wash (Paula's Choice CLEAR 2,5% oder La Roche-Posay Effaclar Duo Body)","≈15–20€","Wichtigste Ergänzung für Rücken-/Brustakne – evidenzbasiert wirksam."],
-    ["Uriage Kératosane 30 (optional)","≈15–18€","Höher konzentrierte Urea-Alternative/Ergänzung zu Mixa für KP."]
-  ];
-  document.getElementById("newRecTable").innerHTML = "<tr><th>Produkt</th><th>Ca. Preis</th><th>Warum</th></tr>" +
-    newRows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
-}
+    /* Wochenmengen-Anzeige */
+    const quotas = LIMITS.filter(L=>L.scope===s.scope).map(L=>{
+      const used = limitUsageDays(L, CUR).length;
+      const col = used>=L.maxWeek ? "var(--stop)" : (used>=L.maxWeek-1 ? "var(--warn)" : "var(--ok)");
+      return '<div class="quota"><b>'+L.label+':</b> <span style="color:'+col+'">'+used+" von "+L.maxWeek+
+             '</span> Tagen diese Woche</div>';
+    }).join("");
 
-/* ============ Wissen-Tab: Regeltabelle ============ */
-function renderRuleTable(){
-  document.getElementById("ruleTable").innerHTML = "<tr><th>Kombination</th><th>Einstufung</th><th>Regel</th></tr>" +
-    CONFLICT_RULES.map(r=>{
-      const sevLabel = r.sev==="stop"?"Stopp":(r.sev==="warn"?"Warnung":"Hinweis");
-      const cls = r.sev==="stop"?"achtung":(r.sev==="warn"?"ersetzen":"behalten");
-      return `<tr><td>${TAG_LABELS[r.a]} + ${TAG_LABELS[r.b]}</td><td><span class="badge ${cls}">${sevLabel}</span></td><td>${r.text}</td></tr>`;
-    }).join("") +
-    `<tr><td>Niacinamid + Vitamin C</td><td><span class="badge behalten">Kein Konflikt</span></td><td>Alter Mythos, wissenschaftlich widerlegt – unbedenklich gleichzeitig nutzbar.</td></tr>
-     <tr><td>Ceramide / Hyaluronsäure + alles</td><td><span class="badge behalten">Immer ok</span></td><td>Barriere-Unterstützung, keine Interaktionsrisiken – frei kombinierbar.</td></tr>`;
-}
-
-/* ============ Export / Import ============ */
-function exportData(){
-  const data = {
-    version:1,
-    exportedAt: document.getElementById("logDate").value || todayStr(),
-    products: PRODUCTS,
-    log: LOG,
-    plannedIpl: PLANNED_IPL,
-    weekplan: WEEKPLAN
-  };
-  const blob = new Blob([JSON.stringify(data,null,2)], {type:"application/json"});
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = "pflegeplan-sicherung.json";
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  URL.revokeObjectURL(url);
-}
-function importData(event){
-  const file = event.target.files[0];
-  if(!file) return;
-  const reader = new FileReader();
-  reader.onload = function(e){
-    try{
-      const data = JSON.parse(e.target.result);
-      applyState(data);
-      renderAll();
-      persist();
-      document.getElementById("importStatus").textContent = "✅ Daten erfolgreich geladen.";
-    }catch(err){
-      document.getElementById("importStatus").textContent = "❌ Datei konnte nicht gelesen werden: "+err.message;
-    }
-  };
-  reader.readAsText(file);
-}
-
-/* ============ Initiales Rendering ============ */
-function renderAll(){
-  if(!document.getElementById("logDate").value){
-    document.getElementById("logDate").value = todayStr();
-  }
-  renderDayLists();
-  restoreDaySelection(document.getElementById("logDate").value);
-  renderProductList();
-  renderWeekTable();
-  renderAssessTable();
-  renderRuleTable();
-  renderHistory();
-  renderPlannedIpl();
-}
-
-/* Beim Datumswechsel: bereits gespeicherte Auswahl dieses Tages wieder anzeigen */
-function restoreDaySelection(date){
-  const e = LOG[date];
-  document.querySelectorAll(".faceAM, .facePM, .hairProd, .bodyProd").forEach(cb=>cb.checked=false);
-  document.querySelectorAll("#iplZones input, #shaveZones input").forEach(cb=>cb.checked=false);
-  document.querySelectorAll("[id^='zones-'] input").forEach(cb=>cb.checked=false);
-  document.querySelectorAll("[id^='zones-']").forEach(el=>el.style.display="none");
-  document.getElementById("iplToday").checked = false;
-  document.getElementById("shaveToday").checked = false;
-  document.getElementById("iplZones").style.display = "none";
-  document.getElementById("shaveZones").style.display = "none";
-  document.getElementById("conflictCard").style.display = "none";
-  if(!e) return;
-  (e.faceAM||[]).forEach(id=>{const el=document.querySelector('.faceAM[value="'+id+'"]'); if(el) el.checked=true;});
-  (e.facePM||[]).forEach(id=>{const el=document.querySelector('.facePM[value="'+id+'"]'); if(el) el.checked=true;});
-  (e.hair||[]).forEach(id=>{const el=document.querySelector('.hairProd[value="'+id+'"]'); if(el) el.checked=true;});
-  (e.body||[]).forEach(b=>{
-    const el=document.querySelector('.bodyProd[value="'+b.id+'"]');
-    if(el){ el.checked=true; toggleBodyZones(b.id, true); }
-    const zc = document.getElementById("zones-"+b.id);
-    if(zc) (b.zones||[]).forEach(z=>{const zi=zc.querySelector('input[data-zone="'+z+'"]'); if(zi) zi.checked=true;});
+    html += '<div class="slotbox"><div class="sh">'+s.icon+" "+s.title+'</div>'+
+      '<select onchange="setFocus(\''+s.fkey+'\',this.value)">'+opts+'</select>'+
+      '<div style="margin-top:9px;">'+accs+'</div>'+quotas+'</div>';
   });
-  if((e.iplZones||[]).length){
-    document.getElementById("iplToday").checked = true;
-    document.getElementById("iplZones").style.display = "flex";
-    e.iplZones.forEach(z=>{const zi=document.querySelector('#iplZones input[data-zone="'+z+'"]'); if(zi) zi.checked=true;});
-  }
-  if((e.shaveZones||[]).length){
-    document.getElementById("shaveToday").checked = true;
-    document.getElementById("shaveZones").style.display = "flex";
-    e.shaveZones.forEach(z=>{const zi=document.querySelector('#shaveZones input[data-zone="'+z+'"]'); if(zi) zi.checked=true;});
-  }
+  document.getElementById("slots").innerHTML = html;
 }
-document.getElementById("logDate").addEventListener("change", function(){
-  restoreDaySelection(this.value);
-});
 
-/* ============ Start ============ */
-document.getElementById("logDate").value = todayStr();
-loadStored();
-renderAll();
-if(storageAvailable){
-  const el = document.getElementById("storageStatus");
-  if(el) el.innerHTML = "✅ Automatisches Speichern im Browser ist aktiv – deine Einträge bleiben erhalten, wenn du die Seite schließt.";
-} else {
-  showStorageWarning();
+function setFocus(fkey, val){
+  const e = ensureDay(CUR);
+  e.focus[fkey] = val;
+  renderPlanTab(); persist();
 }
+function toggleProduct(slotKey, id, on){
+  const e = ensureDay(CUR);
+  if(slotKey==="body"){
+    e.body = e.body||[];
+    if(on){
+      if(!e.body.some(b=>b.id===id)){
+        const p = prodById(id);
+        e.body.push({id, zones: bodyZonesOf(p, [])});
+      }
+    } else e.body = e.body.filter(b=>b.id!==id);
+  } else {
+    e[slotKey] = e[slotKey]||[];
+    if(on){ if(e[slotKey].indexOf(id)<0) e[slotKey].push(id); }
+    else e[slotKey] = e[slotKey].filter(x=>x!==id);
+  }
+  renderPlanTab(); persist();
+}
+function setZone(id, zone, on){
+  const e = ensureDay(CUR);
+  const b = (e.body||[]).find(x=>x.id===id);
+  if(!b) return;
+  b.zones = b.zones||[];
+  if(on){ if(b.zones.indexOf(zone)<0) b.zones.push(zone); }
+  else b.zones = b.zones.filter(z=>z!==zone);
+  renderPlanTab(); persist();
+}
+function setNote(v){ ensureDay(CUR).note = v; persist(); }
+function onIplToggle(){
+  const e = ensureDay(CUR);
+  if(!document.getElementById("iplToday").checked) e.iplZones = [];
+  renderPlanTab(); persist();
+}
+function onShaveToggle(){
+  const e = ensureDay(CUR);
+  if(!document.getElementById("shaveToday").checked) e.shaveZones = [];
+  renderPlanTab(); persist();
+}
+function toggleZoneList(which, zone, on){
+  const e = ensureDay(CUR);
+  const arr = which==="ipl" ? (e.iplZones=e.iplZones||[]) : (e.shaveZones=e.shaveZones||[]);
+  const i = arr.indexOf(zone);
+  if(on && i<0) arr.push(zone);
+  if(!on && i>=0) arr.splice(i,1);
+  renderPlanTab(); persist();
+}
+function clearDay(){
+  if(!LOG[CUR]) return;
+  if(!confirm("Alle Einträge für den "+deDate(CUR)+" löschen?")) return;
+  delete LOG[CUR];
+  renderPlanTab(); persist();
+}
+function toggleDone(){
+  const e = ensureDay(CUR);
+  if(!e.done){
+    e.done = true;
+    if(!e.counted){
+      const used = new Set(slotIds(CUR,"faceAM").concat(slotIds(CUR,"facePM"),slotIds(CUR,"hair"),slotIds(CUR,"body")));
+      used.forEach(id=>{ const p=prodById(id); if(p&&p.fuell>0) p.fuell=Math.max(0,p.fuell-2); });
+      e.counted = true;
+    }
+  } else e.done = false;
+  renderAll(); persist();
+}
+
+function applyReco(){
+  const r = window.__reco || recommendFor(CUR);
+  const e = ensureDay(CUR);
+  e.faceAM = r.faceAM.prods.map(p=>p.id);
+  e.facePM = r.facePM.prods.map(p=>p.id);
+  e.hair   = r.hair.prods.map(p=>p.id);
+  e.body   = r.body.prods.map(p=>({id:p.id, zones: bodyZonesOf(p, r.body.zones)}));
+  renderPlanTab(); persist();
+}
+function fillWeek(){
+  weekDates(CUR).forEach(d=>{
+    const keep = CUR; CUR = d;
+    const r = recommendFor(d);
+    const e = ensureDay(d);
+    if(!e.done){
+      e.faceAM = r.faceAM.prods.map(p=>p.id);
+      e.facePM = r.facePM.prods.map(p=>p.id);
+      e.hair   = r.hair.prods.map(p=>p.id);
+      e.body   = r.body.prods.map(p=>({id:p.id, zones: bodyZonesOf(p, r.body.zones)}));
+    }
+    CUR = keep;
+  });
+  renderPlanTab(); persist();
+}
+
+/* Prüfung eines Tages */
+function checkDay(date){
+  const msgs = [];
+  SLOTS.forEach(s=>{
+    const ids = slotIds(date, s.key);
+    ids.forEach(id=>{
+      const p = prodById(id); if(!p) return;
+      const b = blockReason(date, s.key, p);
+      if(b) msgs.push({sev:b.sev, text:s.title+" – "+pname(p)+": "+b.text});
+    });
+    /* weiche Regeln */
+    const prods = ids.map(prodById).filter(Boolean);
+    const tags = [...new Set(prods.flatMap(p=>p.tags||[]))].filter(t=>ACTIVE_TAGS.indexOf(t)>=0);
+    for(let i=0;i<tags.length;i++) for(let j=i+1;j<tags.length;j++){
+      const r = ruleFor(tags[i],tags[j]);
+      if(r && r.sev!=="stop") msgs.push({sev:r.sev, text:s.title+" – "+r.text});
+    }
+    if(tags.indexOf("zink")>=0 && tags.length>1)
+      msgs.push({sev:"info", text:s.title+" – Zink als letzten Schritt auftragen."});
+  });
+  const e = day(date);
+  (e.iplZones||[]).forEach(z=>{
+    const act = (e.body||[]).map(b=>prodById(b.id)).filter(p=>p&&activeTagsOf(p).length&&bodyZonesOf(p,[]).indexOf(z)>=0);
+    if(act.length) msgs.push({sev:"stop", text:"IPL an „"+z+"“ und gleichzeitig Wirkstoffe dort: "+act.map(pname).join(", ")+"."});
+  });
+  if((e.faceAM||[]).length && !(e.faceAM||[]).some(id=>{const p=prodById(id);return p&&(p.tags||[]).indexOf("sunscreen")>=0;}))
+    msgs.push({sev:"warn", text:"Morgens ohne Sonnenschutz. Bei Retinoid- und Säurenutzung ist SPF Pflicht."});
+  return msgs;
+}
+function renderDayCheck(){
+  const msgs = checkDay(CUR);
+  document.getElementById("dayCheck").innerHTML = msgs.length
+    ? msgs.map(m=>'<div class="msg '+m.sev+'">'+m.text+'</div>').join("")
+    : '<div class="msg ok">Alles stimmig für diesen Tag.</div>';
+}
+function renderWeekCheck(){
+  const msgs = [];
+  weekDates(CUR).forEach(d=>{
+    checkDay(d).filter(m=>m.sev==="stop").forEach(m=>msgs.push({sev:"stop", text:DAYS_SHORT[weekdayIdx(d)]+", "+deDate(d)+": "+m.text}));
+  });
+  LIMITS.forEach(L=>{
+    const used = limitUsageDays(L, CUR).length;
+    if(used>L.maxWeek) msgs.push({sev:"stop", text:L.label+": "+used+" Tage geplant, empfohlen sind höchstens "+L.maxWeek+"."});
+  });
+  const aktiv = limitUsageDays(limitByKey("aktiv_gesicht"), CUR).length;
+  if(aktiv===0) msgs.push({sev:"info", text:"Diese Woche ist kein Wirkstoff-Abend geplant. Für Unreinheiten und Textur wären zwei bis drei sinnvoll."});
+  const bpo = limitUsageDays(limitByKey("bpo"), CUR).length;
+  if(bpo<2) msgs.push({sev:"info", text:"Für Rücken und Brust sind drei bis fünf Benzoylperoxid-Tage pro Woche üblich, geplant sind "+bpo+"."});
+  document.getElementById("weekCheck").innerHTML = msgs.length
+    ? msgs.map(m=>'<div class="msg '+m.sev+'">'+m.text+'</div>').join("")
+    : '<div class="msg ok">Die Woche ist stimmig geplant.</div>';
+}
+
+function renderDayHeader(){
+  const e = LOG[CUR];
+  document.getElementById("dayTitle").textContent = weekdayOf(CUR)+", "+deDate(CUR)+(CUR===todayStr()?" (heute)":"");
+  const btn = document.getElementById("doneBtn");
+  btn.textContent = (e&&e.done) ? "✓ Als erledigt markiert – rückgängig machen" : "Diesen Tag als erledigt markieren";
+  btn.style.background = (e&&e.done) ? "var(--ok)" : "var(--accent)";
+  document.getElementById("dayNote").value = (e&&e.note)||"";
+  const ipl = (e&&e.iplZones)||[], sh = (e&&e.shaveZones)||[];
+  document.getElementById("iplToday").checked = ipl.length>0;
+  document.getElementById("shaveToday").checked = sh.length>0;
+  const iz = document.getElementById("iplZones"), sz = document.getElementById("shaveZones");
+  iz.style.display = ipl.length? "flex":"none";
+  sz.style.display = sh.length? "flex":"none";
+  iz.innerHTML = IPL_ZONES.map(z=>'<label><input type="checkbox"'+(ipl.indexOf(z)>=0?" checked":"")+
+    ' onchange="toggleZoneList(\'ipl\',\''+esc(z)+'\',this.checked)"> '+esc(z)+'</label>').join("");
+  sz.innerHTML = ZONES.map(z=>'<label><input type="checkbox"'+(sh.indexOf(z)>=0?" checked":"")+
+    ' onchange="toggleZoneList(\'shave\',\''+esc(z)+'\',this.checked)"> '+esc(z)+'</label>').join("");
+  if(document.getElementById("iplToday").checked) iz.style.display="flex";
+  if(document.getElementById("shaveToday").checked) sz.style.display="flex";
+}
+
+function renderTemplate(){
+  document.getElementById("templateBox").innerHTML = DAYS.map(d=>{
+    const rows = SLOTS.map(s=>{
+      const rec = RECOMMENDED_WEEK[d][s.fkey];
+      const cur = (WEEKPLAN[d]||RECOMMENDED_WEEK[d])[s.fkey];
+      const keys = [rec].concat(Object.keys(s.foci).filter(k=>k!==rec));
+      return '<label class="fld">'+s.icon+" "+s.title+'</label><select onchange="setTemplate(\''+d+'\',\''+s.fkey+'\',this.value)">'+
+        keys.map(k=>'<option value="'+k+'"'+(k===cur?" selected":"")+'>'+(k===rec?"⭐ ":"")+s.foci[k].label+'</option>').join("")+
+        '</select>';
+    }).join("");
+    return '<div class="slotbox"><div class="sh">'+d+'</div>'+rows+'</div>';
+  }).join("");
+}
+function setTemplate(d, fkey, v){
+  WEEKPLAN[d] = WEEKPLAN[d] || Object.assign({}, RECOMMENDED_WEEK[d]);
+  WEEKPLAN[d][fkey] = v;
+  renderPlanTab(); persist();
+}
+function resetTemplate(){ WEEKPLAN = JSON.parse(JSON.stringify(RECOMMENDED_WEEK)); renderPlanTab(); persist(); }
+
+function addPlannedIpl(){
+  const d = document.getElementById("plannedIplDate").value;
+  const zs = Array.from(document.querySelectorAll("#plannedIplZones input:checked")).map(i=>i.dataset.zone);
+  if(!d || !zs.length){ alert("Bitte Datum und mindestens eine Zone wählen."); return; }
+  PLANNED_IPL.push({date:d, zones:zs});
+  document.getElementById("plannedIplDate").value="";
+  document.querySelectorAll("#plannedIplZones input").forEach(i=>i.checked=false);
+  renderPlanTab(); persist();
+}
+function removePlannedIpl(i){ PLANNED_IPL.splice(i,1); renderPlanTab(); persist(); }
+function renderPlannedIpl(){
+  document.getElementById("plannedIplZones").innerHTML = IPL_ZONES.map(z=>
+    '<label><input type="checkbox" data-zone="'+esc(z)+'"> '+esc(z)+'</label>').join("");
+  const box = document.getElementById("plannedIplList");
+  box.innerHTML = PLANNED_IPL.length
+    ? PLANNED_IPL.map((p,i)=>({p,i})).sort((a,b)=>a.p.date.localeCompare(b.p.date))
+        .map(({p,i})=>'<div style="font-size:13px;border-bottom:1px dashed var(--line);padding:7px 0;"><b>'+
+          deDate(p.date)+'</b> – '+esc(p.zones.join(", "))+' <button class="tiny" onclick="removePlannedIpl('+i+')">entfernen</button></div>').join("")
+    : "<small class='note'>Noch keine Termine eingetragen.</small>";
+}
+function renderLowStock(){
+  const low = PRODUCTS.filter(p=>p.status==="vorhanden" && p.fuell<=20);
+  document.getElementById("lowStockAlert").innerHTML = low.length
+    ? '<div class="msg warn">Bald leer: '+low.map(p=>esc(pname(p))+" ("+p.fuell+" %)").join(", ")+'</div>' : "";
+}
+function renderPlanTab(){
+  renderWeekBar(); renderDayHeader(); renderReco(); renderSlots();
+  renderDayCheck(); renderWeekCheck(); renderTemplate(); renderPlannedIpl(); renderLowStock();
+}
+
+/* ==================================================================
+   PRODUKTE
+   ================================================================== */
+function fuellColor(v){ return v<=20?"var(--stop)":(v<=40?"#d79a2b":"var(--ok)"); }
+function groupKeyOf(p, mode){
+  if(mode==="art") return ART_LABELS[p.art]||p.art;
+  if(mode==="marke") return p.marke||"Ohne Marke";
+  if(mode==="bereich") return ({gesicht:"Gesicht",koerper:"Körper",haare:"Haare"})[p.bereich]||p.bereich;
+  if(mode==="zeit") return ({AM:"Morgens",PM:"Abends",beides:"Morgens und abends",kur:"Kur"})[p.zeit]||p.zeit;
+  if(mode==="zweck") return (p.zweck&&p.zweck.length)?(ZWECK_LABELS[p.zweck[0]]||p.zweck[0]):"Ohne Zweck";
+  if(mode==="zone") return (p.zonen&&p.zonen.length)?p.zonen[0]:"Ohne Zone";
+  if(mode==="fuellstand") return p.fuell<=20?"Fast leer":(p.fuell<=50?"Halb voll":"Gut gefüllt");
+  return "Alle";
+}
+function renderProducts(){
+  const mode = document.getElementById("groupBy").value;
+  const q = (document.getElementById("filterProd").value||"").toLowerCase();
+  const showRecs = document.getElementById("showRecs").checked;
+  const list = PRODUCTS.filter(p=>{
+    if(!showRecs && p.status==="empfohlen") return false;
+    if(q && pname(p).toLowerCase().indexOf(q)<0) return false;
+    return true;
+  });
+  const groups = {};
+  list.forEach(p=>{ const k=groupKeyOf(p,mode); (groups[k]=groups[k]||[]).push(p); });
+  const keys = Object.keys(groups).sort((a,b)=>a.localeCompare(b,"de"));
+  if(!keys.length){ document.getElementById("productList").innerHTML="<small class='note'>Nichts gefunden.</small>"; return; }
+  document.getElementById("productList").innerHTML = keys.map(k=>{
+    const cards = groups[k].map(p=>{
+      const rec = p.status==="empfohlen";
+      const tags = (p.tags||[]).map(t=>'<span class="tag">'+(TAG_LABELS[t]||t)+'</span>').join("")+
+                   (p.zweck||[]).map(z=>'<span class="tag">'+(ZWECK_LABELS[z]||z)+'</span>').join("");
+      const lim = LIMITS.filter(L=>(p.tags||[]).some(t=>L.tags.indexOf(t)>=0) && L.maxWeek<7)
+                        .map(L=>L.label+" höchstens "+L.maxWeek+"×/Woche").join(" · ");
+      let ctrl;
+      if(rec){
+        ctrl = '<div style="margin-top:8px;"><button class="tiny" onclick="markOwned(\''+p.id+'\')">Habe ich jetzt</button>'+
+               (p.preis?' <span class="tag">'+esc(p.preis)+'</span>':'')+'</div>';
+      } else {
+        ctrl = '<div style="margin-top:9px;">'+
+          '<div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);">'+
+          '<span>Füllstand</span><span id="fv-'+p.id+'">'+p.fuell+' %</span></div>'+
+          '<div class="bar"><i id="fb-'+p.id+'" style="width:'+p.fuell+'%;background:'+fuellColor(p.fuell)+'"></i></div>'+
+          '<input type="range" min="0" max="100" step="5" value="'+p.fuell+'" style="width:100%;accent-color:var(--accent);margin-top:6px;" '+
+          'oninput="setFuell(\''+p.id+'\',this.value,false)" onchange="setFuell(\''+p.id+'\',this.value,true)">'+
+          '<div class="flexrow" style="margin-top:4px;">'+
+          '<button class="tiny" onclick="bumpFuell(\''+p.id+'\',-10)">−10 %</button>'+
+          '<button class="tiny" onclick="setFuell(\''+p.id+'\',100,true)">Neu gekauft</button>'+
+          '<button class="tiny" onclick="setFuell(\''+p.id+'\',0,true)">Leer</button>'+
+          '<button class="tiny" onclick="toggleNoPlan(\''+p.id+'\')" style="'+
+            (p.noPlan?'border-color:var(--accent);color:var(--accent-dark);font-weight:600;':'')+'">'+
+            (p.noPlan?"Wieder einplanen":"Nicht einplanen")+'</button>'+
+          '<button class="tiny" onclick="removeProduct(\''+p.id+'\')">Entfernen</button></div></div>';
+      }
+      return '<div class="prodcard"><div class="nm">'+esc(pname(p))+(rec?' <span class="badge neu">empfohlen</span>':'')+
+        (p.noPlan?' <span class="badge mittel">nicht in der Planung</span>':'')+'</div>'+
+        '<div class="meta">'+(ART_LABELS[p.art]||p.art)+' · '+
+        ({AM:"morgens",PM:"abends",beides:"morgens und abends",kur:"Kur"}[p.zeit]||p.zeit)+
+        ((p.zonen&&p.zonen.length)?' · '+esc(p.zonen.join(", ")):'')+'</div>'+
+        '<div style="margin-top:5px;">'+tags+'</div>'+
+        (lim?'<small class="note" style="margin-top:5px;">'+esc(lim)+'</small>':'')+
+        (p.notiz?'<small class="note" style="margin-top:5px;">'+esc(p.notiz)+'</small>':'')+ctrl+'</div>';
+    }).join("");
+    return '<div class="grouphead">'+esc(k)+' ('+groups[k].length+')</div>'+cards;
+  }).join("");
+}
+function setFuell(id,v,save){
+  const p = prodById(id); if(!p) return;
+  p.fuell = Math.max(0,Math.min(100,parseInt(v,10)||0));
+  const fv=document.getElementById("fv-"+id), fb=document.getElementById("fb-"+id);
+  if(fv) fv.textContent = p.fuell+" %";
+  if(fb){ fb.style.width=p.fuell+"%"; fb.style.background=fuellColor(p.fuell); }
+  if(save){ renderProducts(); renderShop(); renderPlanTab(); persist(); }
+}
+function bumpFuell(id,d){ const p=prodById(id); if(p) setFuell(id,p.fuell+d,true); }
+function toggleNoPlan(id){
+  const p = prodById(id); if(!p) return;
+  p.noPlan = !p.noPlan;
+  renderAll(); persist();
+}
+function markOwned(id){ const p=prodById(id); if(p){p.status="vorhanden";p.fuell=100;} renderAll(); persist(); }
+function removeProduct(id){
+  if(!confirm("Produkt wirklich entfernen?")) return;
+  PRODUCTS = PRODUCTS.filter(p=>p.id!==id);
+  Object.keys(LOG).forEach(d=>{
+    const e = LOG[d];
+    e.faceAM=(e.faceAM||[]).filter(x=>x!==id); e.facePM=(e.facePM||[]).filter(x=>x!==id);
+    e.hair=(e.hair||[]).filter(x=>x!==id); e.body=(e.body||[]).filter(b=>b.id!==id);
+  });
+  renderAll(); persist();
+}
+function fillArtOptions(){
+  const b = document.getElementById("npBereich").value;
+  document.getElementById("npArt").innerHTML = (ART_BY_BEREICH[b]||["sonstiges"])
+    .map(a=>'<option value="'+a+'">'+ART_LABELS[a]+'</option>').join("");
+}
+function addProduct(){
+  const name = document.getElementById("npName").value.trim();
+  if(!name){ alert("Bitte einen Namen eingeben."); return; }
+  PRODUCTS.push({id:"c"+(customIdCounter++), name, marke:document.getElementById("npMarke").value.trim(),
+    bereich:document.getElementById("npBereich").value, art:document.getElementById("npArt").value,
+    tags:Array.from(document.querySelectorAll("#npTags input:checked")).map(e=>e.value),
+    zweck:Array.from(document.querySelectorAll("#npZweck input:checked")).map(e=>e.value),
+    zeit:document.getElementById("npZeit").value, zonen:[], status:"vorhanden", fuell:100});
+  document.getElementById("npName").value=""; document.getElementById("npMarke").value="";
+  document.querySelectorAll("#npTags input:checked,#npZweck input:checked").forEach(e=>e.checked=false);
+  renderAll(); persist();
+}
+
+/* ==================================================================
+   EINKAUF
+   ================================================================== */
+function shopItems(){
+  return PRODUCTS.filter(p=>p.status==="vorhanden"&&p.fuell<=20)
+      .map(p=>({kind:"low",id:p.id,label:pname(p),sub:p.fuell<=0?"leer":"nur noch "+p.fuell+" % übrig"}))
+    .concat(PRODUCTS.filter(p=>p.status==="empfohlen")
+      .map(p=>({kind:"rec",id:p.id,label:pname(p),sub:(p.preis?p.preis+" · ":"")+(p.notiz||"empfohlene Ergänzung")})))
+    .concat(MANUAL_SHOP.map((t,i)=>({kind:"man",id:String(i),label:t,sub:"eigener Eintrag"})));
+}
+function renderShop(){
+  const items = shopItems();
+  const dot = document.getElementById("shopDot");
+  if(items.length){ dot.textContent=items.length; dot.style.display="inline-block"; } else dot.style.display="none";
+  document.getElementById("shopList").innerHTML = items.length
+    ? items.map(it=>'<div class="shoprow"><input type="checkbox" onchange="buyItem(\''+it.kind+'\',\''+it.id+'\')">'+
+        '<div><div>'+esc(it.label)+'</div><small class="note">'+esc(it.sub)+'</small></div></div>').join("")
+    : '<div class="msg ok">Nichts zu besorgen.</div>';
+}
+function buyItem(kind,id){
+  if(kind==="man") MANUAL_SHOP.splice(parseInt(id,10),1);
+  else { const p=prodById(id); if(p){ p.status="vorhanden"; p.fuell=100; } }
+  renderAll(); persist();
+}
+function addManualShop(){
+  const v = document.getElementById("manualShop").value.trim(); if(!v) return;
+  MANUAL_SHOP.push(v); document.getElementById("manualShop").value="";
+  renderShop(); persist();
+}
+
+/* ==================================================================
+   PRODUKT-CHECK
+   ================================================================== */
+const INCI_DB = [
+  {re:/retinal|retinaldehyd|retinol|retinyl|tretinoin|adapalen|hydroxypinacolone/i, tag:"retinoid", label:"Retinoid",
+   good:"wirkt gegen Unreinheiten, Textur und Pigmentflecken", warn:"nur abends, nicht mit Säuren am selben Abend, IPL-Zonen aussparen"},
+  {re:/glycolic acid|glycolsäure|mandelic|milchsäure|lactic acid/i, tag:"aha", label:"AHA-Säure",
+   good:"löst Verhornungen, gut bei Keratosis Pilaris", warn:"reizt bei Rötungsneigung, nicht mit Retinoid am selben Abend"},
+  {re:/salicylic acid|salicylsäure|betaine salicylate/i, tag:"bha", label:"Salicylsäure",
+   good:"geht in die Pore, gut bei Unreinheiten an Rücken und Brust", warn:"austrocknend bei ohnehin trockener Haut"},
+  {re:/ascorbic acid|ascorbyl|vitamin c|3-o-ethyl/i, tag:"vitc", label:"Vitamin C",
+   good:"gegen Pigmentflecken und Pickelmale", warn:"morgens, nicht zusammen mit Benzoylperoxid"},
+  {re:/niacinamide/i, tag:"niacinamide", label:"Niacinamid",
+   good:"beruhigt Rötungen, reguliert Talg, sehr gut verträglich", warn:""},
+  {re:/azelaic|azelainsäure/i, tag:"azelainsaeure", label:"Azelainsäure",
+   good:"entzündungshemmend, erste Wahl bei Rötungen plus Unreinheiten", warn:""},
+  {re:/benzoyl peroxide|benzoylperoxid/i, tag:"bpo", label:"Benzoylperoxid",
+   good:"stark gegen Rücken- und Brustakne", warn:"bleicht Textilien, austrocknend, nicht mit Vitamin C"},
+  {re:/ceramide|phytosphingosine|cholesterol/i, tag:"ceramide", label:"Ceramide",
+   good:"baut die Barriere auf, genau richtig für trockene, gereizte Haut", warn:""},
+  {re:/hyaluron|sodium hyaluronate/i, tag:"ha", label:"Hyaluronsäure", good:"bindet Feuchtigkeit", warn:""},
+  {re:/panthenol|allantoin|bisabolol|centella|madecassoside|cica/i, tag:"panthenol", label:"Beruhigende Wirkstoffe",
+   good:"lindert Rötungen und unterstützt die Regeneration", warn:""},
+  {re:/\burea\b|carbamide/i, tag:"urea", label:"Urea", good:"Standard bei Keratosis Pilaris und trockener Haut", warn:""},
+  {re:/zinc oxide|zinc pca|zinkoxid/i, tag:"zink", label:"Zink", good:"beruhigt und deckt einzelne Stellen ab", warn:"als letzten Schritt"},
+  {re:/squalane|glycerin|shea butter|butyrospermum/i, tag:"feuchtigkeit", label:"Feuchtigkeits- und Pflegestoffe",
+   good:"gut bei trockener Haut", warn:""},
+  {re:/titanium dioxide|ethylhexyl|tinosorb|uvinul|octocrylene/i, tag:"sunscreen", label:"UV-Filter",
+   good:"Sonnenschutz, bei Retinoid- und Säurenutzung Pflicht", warn:""}
+];
+const IRRITANT_DB = [
+  {re:/alcohol denat|denatured alcohol|\bsd alcohol/i, label:"Alkohol (Alcohol denat.)", why:"trocknet aus und reizt, bei trockener Haut mit Rötungsneigung ungünstig", weight:-18},
+  {re:/parfum|fragrance|aroma/i, label:"Parfüm", why:"häufigster Auslöser für Reizungen und Rötungen", weight:-15},
+  {re:/limonene|linalool|geraniol|citronellol|eugenol|coumarin/i, label:"Duftstoff-Allergene", why:"typische Reizauslöser bei empfindlicher Haut", weight:-10},
+  {re:/menthol|peppermint|mentha|camphor|eucalyptus/i, label:"Menthol oder ätherische Öle", why:"erzeugt Kühlgefühl, reizt aber die Barriere", weight:-14},
+  {re:/sodium lauryl sulfate|\bsls\b/i, label:"SLS", why:"scharfes Tensid, greift die Barriere an", weight:-12},
+  {re:/hamamelis|witch hazel/i, label:"Hamamelis", why:"oft alkoholhaltig und adstringierend", weight:-8},
+  {re:/coconut oil|cocos nucifera oil|isopropyl myristate|isopropyl palmitate/i, label:"Komedogene Öle", why:"können Unreinheiten an Rücken und Brust verstärken", weight:-10},
+  {re:/lavandula|tea tree|melaleuca|rosmarinus.*oil|essential oil/i, label:"Ätherische Öle", why:"Reizpotenzial bei Rosazea-Tendenz", weight:-10}
+];
+function runCheck(){
+  const name = document.getElementById("chkName").value.trim();
+  const inci = document.getElementById("chkInci").value.trim();
+  if(!name && !inci){ alert("Bitte mindestens einen Produktnamen eingeben."); return; }
+  const hay = name+" "+inci;
+  let score = 62; const found=[], notes=[];
+  INCI_DB.forEach(d=>{ if(d.re.test(hay)) found.push(d); });
+  const irr = IRRITANT_DB.filter(d=>d.re.test(inci));
+  const tags = found.map(f=>f.tag), has = t=>tags.indexOf(t)>=0;
+
+  if(has("ceramide")||has("panthenol")){ score+=12; notes.push({sev:"ok",text:"Enthält barrierestärkende oder beruhigende Wirkstoffe, passt sehr gut zu trockener Haut mit Rötungen."}); }
+  if(has("niacinamide")){ score+=8; notes.push({sev:"ok",text:"Niacinamid ist bei Rötungen plus Unreinheiten eine der zuverlässigsten Zutaten."}); }
+  if(has("azelainsaeure")){ score+=12; notes.push({sev:"ok",text:"Azelainsäure ist bei deinem Hautbild besonders gut belegt."}); }
+  if(has("urea")){ score+=8; notes.push({sev:"ok",text:"Urea ist der Standard bei Keratosis Pilaris."}); }
+  if(has("sunscreen")){ score+=8; notes.push({sev:"ok",text:"Sonnenschutz ist bei deiner Retinoid- und Säurenutzung Pflicht."}); }
+  if(has("bpo")){ score+=6; notes.push({sev:"info",text:"Benzoylperoxid ist gegen Rücken- und Brustakne belegt wirksam. Als Waschprodukt kurz einwirken lassen, nicht großflächig als Leave-on. Bleicht Textilien."}); }
+  if(has("bha")) notes.push({sev:"info",text:"Salicylsäure wirkt gut gegen Unreinheiten, trocknet aber aus. Bei dir eher für Rücken und Brust als fürs Gesicht."});
+  if(has("retinoid")) notes.push({sev:"warn",text:"Retinoid: nur abends, nie mit Säuren am selben Abend, sieben Tage Abstand zu IPL an den behandelten Zonen. In deinem Plan höchstens dreimal pro Woche."});
+  if(has("aha")) notes.push({sev:"warn",text:"AHA-Säure: bei Rötungsneigung sparsam, im Gesicht höchstens zweimal pro Woche, nicht am selben Abend wie das Retinoid."});
+  if(has("vitc")&&has("bpo")){ score-=10; notes.push({sev:"stop",text:"Vitamin C und Benzoylperoxid im selben Produkt ist ungünstig, Benzoylperoxid oxidiert Vitamin C."}); }
+  irr.forEach(i=>{ score+=i.weight; notes.push({sev:"warn",text:i.label+": "+i.why+"."}); });
+  if(!inci){ notes.push({sev:"info",text:"Ohne Inhaltsstoffliste ist das nur eine grobe Einschätzung anhand des Namens."}); score=Math.min(score,75); }
+
+  ["retinoid","aha","bha","vitc","niacinamide","azelainsaeure","urea","bpo","ceramide"].forEach(t=>{
+    if(!has(t)) return;
+    const owned = PRODUCTS.filter(p=>p.status==="vorhanden"&&(p.tags||[]).indexOf(t)>=0);
+    if(owned.length){
+      notes.push({sev:"info",text:"Mit "+(TAG_LABELS[t]||t)+" hast du bereits: "+owned.map(pname).join(", ")+". Ein weiteres Produkt derselben Kategorie bringt meist wenig, eher ersetzen als ergänzen."});
+      score -= 8;
+    }
+  });
+  score = Math.max(0,Math.min(100,Math.round(score)));
+  const v = score>=75?{cls:"gut",txt:"Passt gut zu dir"}:score>=55?{cls:"mittel",txt:"Machbar, mit Einschränkungen"}:{cls:"schlecht",txt:"Eher nicht empfehlenswert"};
+  let platz = "Ohne erkannten Wirkstoff lässt sich kein Platz in der Routine bestimmen.";
+  if(has("sunscreen")) platz="Morgens als letzter Schritt.";
+  else if(has("retinoid")) platz="Abends an einem Retinoid-Abend, danach Ceramide-Pflege. Nicht an Säure-Abenden.";
+  else if(has("aha")||has("bha")) platz="Abends an einem Säure-Abend, nicht an Retinoid-Abenden, danach reichhaltig eincremen.";
+  else if(has("azelainsaeure")) platz="Abends an einem Azelainsäure-Abend, oder morgens bei guter Verträglichkeit.";
+  else if(has("vitc")) platz="Morgens vor Feuchtigkeitspflege und Sonnenschutz.";
+  else if(has("bpo")) platz="Beim Duschen auf Rücken und Brust, an Tagen ohne Säure auf derselben Zone.";
+  else if(has("urea")) platz="Nach dem Duschen auf Arme und Beine, täglich.";
+  else if(has("ceramide")||has("feuchtigkeit")) platz="Als abschließende Pflege, morgens und abends.";
+
+  document.getElementById("checkOut").innerHTML =
+    '<div class="card" style="margin:0;"><div style="display:flex;align-items:center;gap:14px;">'+
+    '<div class="score" style="color:'+(score>=75?"var(--ok)":score>=55?"var(--warn)":"var(--stop)")+'">'+score+'</div>'+
+    '<div><span class="badge '+v.cls+'">'+v.txt+'</span><small class="note">'+esc(name||"Unbenannt")+'</small></div></div>'+
+    (found.length?'<h3>Erkannte Wirkstoffe</h3>'+found.map(f=>'<div class="msg info"><b>'+f.label+'</b> – '+f.good+(f.warn?'. Zu beachten: '+f.warn:'')+'.</div>').join(""):'')+
+    '<h3>Einordnung für dich</h3>'+notes.map(n=>'<div class="msg '+n.sev+'">'+n.text+'</div>').join("")+
+    '<h3>Platz in deiner Routine</h3><div class="msg info">'+platz+'</div></div>';
+}
+async function askAI(){
+  const key=(document.getElementById("aiKey").value||AI.key||"").trim();
+  const model=(document.getElementById("aiModel").value||AI.model||"claude-sonnet-4-5").trim();
+  const out=document.getElementById("aiOut");
+  if(!key){ out.innerHTML='<div class="msg warn">Kein API-Schlüssel hinterlegt.</div>'; return; }
+  const name=document.getElementById("chkName").value.trim();
+  const inci=document.getElementById("chkInci").value.trim();
+  if(!name){ out.innerHTML='<div class="msg warn">Bitte oben einen Produktnamen eingeben.</div>'; return; }
+  out.innerHTML='<div class="msg info">Frage läuft…</div>';
+  const owned=PRODUCTS.filter(p=>p.status==="vorhanden").map(pname).join("; ");
+  const prompt="Du bist eine erfahrene, evidenzbasiert arbeitende Kosmetikerin. Bewerte kurz und konkret auf Deutsch, "+
+    "ob dieses Produkt zu meinem Hautprofil passt.\n\nProfil:\n- "+PROFILE.join("\n- ")+
+    "\n\nVorhandene Produkte: "+owned+"\n\nZu bewerten: "+name+(inci?"\nInhaltsstoffe: "+inci:"")+
+    "\n\nAntworte in höchstens 200 Wörtern: Urteil (kaufen, eher nicht, überflüssig), Begründung, Platz in der Routine, "+
+    "Kombinationsverbote und ob es etwas doppelt. Nenne Unsicherheiten offen.";
+  try{
+    const res = await fetch("https://api.anthropic.com/v1/messages",{method:"POST",
+      headers:{"content-type":"application/json","x-api-key":key,"anthropic-version":"2023-06-01",
+               "anthropic-dangerous-direct-browser-access":"true"},
+      body:JSON.stringify({model,max_tokens:700,messages:[{role:"user",content:prompt}]})});
+    const data = await res.json();
+    if(!res.ok){ out.innerHTML='<div class="msg stop">Fehler von der Schnittstelle: '+esc(JSON.stringify(data).slice(0,400))+'</div>'; return; }
+    out.innerHTML='<div class="msg ok" style="white-space:pre-wrap;">'+esc((data.content||[]).map(c=>c.text||"").join("\n")||"Keine Antwort.")+'</div>';
+    persist();
+  }catch(err){
+    out.innerHTML='<div class="msg stop">Verbindung fehlgeschlagen: '+esc(err.message)+'. Prüfe Schlüssel, Modellnamen und Internetverbindung.</div>';
+  }
+}
+
+/* ==================================================================
+   WISSEN
+   ================================================================== */
+function renderTables(){
+  document.getElementById("limitTable").innerHTML =
+    "<tr><th>Wirkstoffgruppe</th><th>Höchstens</th><th>Abstand</th><th>Warum</th></tr>" +
+    LIMITS.map(L=>"<tr><td>"+L.label+"</td><td>"+(L.maxWeek>=7?"täglich möglich":L.maxWeek+"× pro Woche")+"</td><td>"+
+      (L.minDiff>1?"mind. "+L.minDiff+" Tage":"kein Mindestabstand")+"</td><td>"+L.why+"</td></tr>").join("") +
+    CROSS_LIMITS.map(C=>"<tr><td>"+limitByKey(C.a).label+" ↔ "+limitByKey(C.b).label+
+      "</td><td>–</td><td>mind. "+C.minDiff+" Tage</td><td>"+C.text+"</td></tr>").join("");
+
+  document.getElementById("ruleTable").innerHTML =
+    "<tr><th>Kombination</th><th>Stufe</th><th>Regel</th></tr>" +
+    CONFLICT_RULES.map(r=>{
+      const lab = r.sev==="stop"?"gesperrt":(r.sev==="warn"?"Warnung":"Hinweis");
+      const cls = r.sev==="stop"?"schlecht":(r.sev==="warn"?"mittel":"gut");
+      return "<tr><td>"+TAG_LABELS[r.a]+" + "+TAG_LABELS[r.b]+"</td><td><span class='badge "+cls+"'>"+lab+"</span></td><td>"+r.text+"</td></tr>";
+    }).join("") +
+    "<tr><td>Niacinamid + Vitamin C</td><td><span class='badge gut'>kein Konflikt</span></td><td>Alter Mythos, wissenschaftlich widerlegt.</td></tr>"+
+    "<tr><td>Zwei Retinoid-Produkte</td><td><span class='badge schlecht'>gesperrt</span></td><td>Nie am selben Abend, nur abwechselnd.</td></tr>"+
+    "<tr><td>Ceramide, Hyaluronsäure, Panthenol</td><td><span class='badge gut'>immer erlaubt</span></td><td>Barrierepflege ist mit allem kombinierbar.</td></tr>";
+
+  document.getElementById("profileBox").innerHTML = "<ul style='font-size:14px;margin:0;padding-left:20px;'>"+
+    PROFILE.map(p=>"<li>"+esc(p)+"</li>").join("")+"</ul>";
+}
+
+/* ==================================================================
+   INIT
+   ================================================================== */
+document.querySelectorAll("#tabnav button").forEach(b=>{
+  b.addEventListener("click",()=>{
+    document.querySelectorAll("#tabnav button").forEach(x=>x.classList.remove("active"));
+    document.querySelectorAll("section.tab").forEach(s=>s.classList.remove("active"));
+    b.classList.add("active");
+    document.getElementById("tab-"+b.dataset.tab).classList.add("active");
+    window.scrollTo({top:0});
+  });
+});
+function renderAll(){ renderPlanTab(); renderProducts(); renderShop(); renderTables(); }
+
+document.getElementById("npTags").innerHTML = Object.keys(TAG_LABELS)
+  .map(t=>'<label><input type="checkbox" value="'+t+'"> '+TAG_LABELS[t]+'</label>').join("");
+document.getElementById("npZweck").innerHTML = Object.keys(ZWECK_LABELS)
+  .map(t=>'<label><input type="checkbox" value="'+t+'"> '+ZWECK_LABELS[t]+'</label>').join("");
+fillArtOptions();
+
+CUR = todayStr();
+loadStored();
+document.getElementById("aiKey").value = AI.key||"";
+document.getElementById("aiModel").value = AI.model||"claude-sonnet-4-5";
+renderAll();
+document.getElementById("storageStatus").innerHTML = storageAvailable
+  ? "✅ Automatisches Speichern im Browser ist aktiv."
+  : "⚠️ Dieser Browser erlaubt kein automatisches Speichern. Bitte die Sicherungsdatei nutzen.";
 </script>
 </body>
 </html>
